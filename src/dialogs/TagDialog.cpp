@@ -44,6 +44,7 @@ TagDialog::TagDialog(const git::Repository &repo, const QString &id,
     mPush = nullptr;
 
   QCheckBox *annotated = new QCheckBox(tr("Annotated"), this);
+  mAnnotated = annotated;
   ExpandButton *expand = new ExpandButton(this);
   connect(annotated, &QCheckBox::toggled, expand, &ExpandButton::setChecked);
 
@@ -147,4 +148,7 @@ git::Remote TagDialog::remote() const {
 
 QString TagDialog::name() const { return mNameField->text(); }
 
-QString TagDialog::message() const { return mMessage->toPlainText(); }
+// Only an annotated tag has a message.
+QString TagDialog::message() const {
+  return mAnnotated->isChecked() ? mMessage->toPlainText() : QString();
+}

@@ -40,6 +40,7 @@ private:
   QLineEdit *mNameField;
   QCheckBox *mForce;
   QCheckBox *mPush;
+  QCheckBox *mAnnotated;
   QTextEdit *mMessage;
   QListWidget *mListWidget{nullptr};
   QStringList mExistingTags;
