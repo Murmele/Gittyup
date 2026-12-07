@@ -46,8 +46,8 @@ void TestGitCredential::findsHelperInGitExecPath() {
 
   QString username;
   QString password;
-  bool found = GitCredential("fake").get("https://example.com", username,
-                                         password);
+  bool found =
+      GitCredential("fake").get("https://example.com", username, password);
 
   qunsetenv("GIT_EXEC_PATH");
 
@@ -63,8 +63,8 @@ void TestGitCredential::failsWhenHelperIsMissing() {
 
   QString username;
   QString password;
-  bool found = GitCredential("fake").get("https://example.com", username,
-                                         password);
+  bool found =
+      GitCredential("fake").get("https://example.com", username, password);
 
   qunsetenv("GIT_EXEC_PATH");
 
