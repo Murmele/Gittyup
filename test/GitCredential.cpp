@@ -24,9 +24,17 @@ void TestGitCredential::findsHelperInGitExecPath() {
   QVERIFY(dir.isValid());
 
 #ifdef Q_OS_WIN
+  // "echo" in a batch file ends lines with CRLF, but helpers use LF. "type"
+  // copies the response file unchanged.
+  QFile response(dir.filePath("response.txt"));
+  QVERIFY(response.open(QFile::WriteOnly));
+  QByteArray responseData = "username=user\npassword=secret\n";
+  QCOMPARE(response.write(responseData), responseData.size());
+  response.close();
+
   QString name = "git-credential-fake.bat";
-  QByteArray script = "@echo off\r\nmore >nul\r\necho username=user\r\necho "
-                      "password=secret\r\n";
+  QByteArray script =
+      "@echo off\r\nmore >nul\r\ntype \"%~dp0response.txt\"\r\n";
 #else
   QString name = "git-credential-fake";
   QByteArray script =
