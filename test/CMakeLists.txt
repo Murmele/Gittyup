@@ -89,6 +89,7 @@ execute_process(
     ${CMAKE_CURRENT_BINARY_DIR}/Resources)
 
 # Add tests.
+test(NAME blame)
 test(NAME bare_repo)
 test(NAME init_repo)
 test(NAME merge)
@@ -102,6 +103,7 @@ test(NAME main_window)
 test(NAME new_branch_dialog)
 test(NAME sanity)
 test(NAME Diff)
+test(NAME DiffView)
 test(NAME EditorLineInfos)
 test(NAME CommitAuthorCommitter)
 test(NAME rebase)
@@ -115,6 +117,10 @@ test(NAME fileContextMenu NO_WIN32_OFFSCREEN)
 test(NAME Setting)
 test(NAME commitMessageTemplate)
 test(NAME commitEditor)
+test(NAME RepositoryWatcher)
+test(NAME RepoViewAutoRefresh)
+test(NAME PathFilter)
+test(NAME SpellChecker)
 
 # Test case not compatible with Windows
 if(NOT WIN32)
