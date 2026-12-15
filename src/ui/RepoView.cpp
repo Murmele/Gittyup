@@ -395,7 +395,13 @@ RepoView::RepoView(const git::Repository &repo, MainWindow *parent)
 
   // Create log.
   mLogRoot = new LogEntry(this);
-  connect(mLogRoot, &LogEntry::errorInserted, this, &RepoView::suspendLogTimer);
+  connect(mLogRoot, &LogEntry::errorInserted, this, [this] {
+    // An error keeps the log visible. Remember that the insertion of the
+    // pending batch contained an error so that startLogTimer() does not
+    // re-enable the automatic hiding for it.
+    mLogErrorInserted = true;
+    suspendLogTimer();
+  });
 
   mLogView = new LogView(mLogRoot, this);
   connect(mLogView, &LogView::linkActivated, this, &RepoView::visitLink);
@@ -408,7 +414,7 @@ RepoView::RepoView(const git::Repository &repo, MainWindow *parent)
   QShortcut *esc = new QShortcut(tr("Esc"), mLogView);
   esc->setContext(Qt::WidgetWithChildrenShortcut);
   connect(esc, &QShortcut::activated, mLogView,
-          [this] { setLogVisible(false); });
+          [this] { setLogVisible(false, true); });
 
   connect(notifier, &git::RepositoryNotifier::indexStageError, this,
           [this] { error(mLogRoot, tr("stage")); });
@@ -425,9 +431,18 @@ RepoView::RepoView(const git::Repository &repo, MainWindow *parent)
 
   // Automatically hide the log when the model changes.
   connect(mLogView->model(), &QAbstractItemModel::rowsInserted, this,
-          &RepoView::startLogTimer);
+          [this](const QModelIndex &parent, int, int) {
+            bool error = mLogErrorInserted;
+            mLogErrorInserted = false;
+
+            // A new top-level entry starts a new operation. In that case the
+            // auto-hide timer must be (re)armed even if the log is already
+            // visible, otherwise a log that was left open by a previous
+            // operation (or opened by the user) would never hide again.
+            startLogTimer(!parent.isValid() && !error);
+          });
   connect(mLogView->model(), &QAbstractItemModel::dataChanged, this,
-          &RepoView::startLogTimer);
+          [this] { startLogTimer(); });
 
   addWidget(mDetailSplitter);
   addWidget(mLogView);
@@ -435,8 +450,10 @@ RepoView::RepoView(const git::Repository &repo, MainWindow *parent)
   setStretchFactor(0, 1);
   setSizes({1, 0});
 
-  connect(this, &QSplitter::splitterMoved,
-          [this] { mIsLogVisible = (sizes().last() > 0); });
+  connect(this, &QSplitter::splitterMoved, [this] {
+    mIsLogVisible = (sizes().last() > 0);
+    mLogHiddenByUser = !mIsLogVisible;
+  });
 
   // Restore splitter state.
   mDetailSplitter->restoreState(QSettings().value(kSplitterKey).toByteArray());
@@ -871,7 +888,14 @@ void RepoView::cancelIndexing() {
 
 bool RepoView::isLogVisible() const { return mIsLogVisible; }
 
-void RepoView::setLogVisible(bool visible) {
+void RepoView::setLogVisible(bool visible, bool userInitiated) {
+  if (userInitiated) {
+    // Remember the explicit choice of the user so that log output arriving
+    // afterwards does not reopen (or hide) the log behind the user's back.
+    mLogHiddenByUser = !visible;
+    mLogTimer.stop();
+  }
+
   if (visible == mIsLogVisible)
     return;
 
@@ -2916,10 +2940,20 @@ void RepoView::notifyReferenceUpdated(const QString &name) {
   emit mRepo.notifier()->referenceUpdated(mRepo.lookupRef(name));
 }
 
-void RepoView::startLogTimer() {
+void RepoView::startLogTimer(bool newOperation) {
+  // A new operation takes over the log again, even if the user closed it.
+  if (newOperation)
+    mLogHiddenByUser = false;
+
+  // The log was closed explicitly by the user. Keep it closed until the
+  // user opens it again or a new operation starts.
+  if (mLogHiddenByUser)
+    return;
+
   // Don't start the timer if the log is already visible and the
-  // timer isn't running. The log was opened manually by the user.
-  if (isLogVisible() && !mLogTimer.isActive())
+  // timer isn't running. The log was opened manually by the user
+  // or left open by an error of a previous operation.
+  if (!newOperation && isLogVisible() && !mLogTimer.isActive())
     return;
 
   setLogVisible(true);
