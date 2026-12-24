@@ -121,6 +121,12 @@ test(NAME RepositoryWatcher)
 test(NAME RepoViewAutoRefresh)
 test(NAME PathFilter)
 test(NAME SpellChecker)
+test(NAME search)
+
+# The search test runs the indexer to fill the index.
+add_dependencies(test_search gittyup-indexer)
+target_compile_definitions(
+  test_search PRIVATE INDEXER_EXECUTABLE="$<TARGET_FILE:gittyup-indexer>")
 
 # Test case not compatible with Windows
 if(NOT WIN32)

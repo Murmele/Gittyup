@@ -140,10 +140,17 @@ void index(const Lexer::Lexeme &lexeme, Intermediate::FieldMap &fields,
       }
       break;
 
+    // Only index the numbers in commit messages (e.g. issue numbers). Adding
+    // the ones in diffs would make the index larger. Phrases ignore numbers,
+    // so they don't take up a position.
+    case Lexer::Number:
+      if ((field & 0x0F) == Index::Message && text.length() <= 64)
+        fields[field][text.toLower()].append(pos);
+      break;
+
     // Ignore everything else.
     case Lexer::Nothing:    // fall through
     case Lexer::Whitespace: // fall through
-    case Lexer::Number:     // fall through
     case Lexer::Operator:   // fall through
     case Lexer::Error:      // fall through
     case Lexer::Regex:      // fall through
