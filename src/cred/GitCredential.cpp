@@ -34,6 +34,17 @@ QString protocol(const QString &url) {
   return !scheme.isEmpty() ? scheme : "ssh";
 }
 
+// Directory where git installs its own helpers (git-credential-*).
+QString gitExecPath() {
+  QProcess process;
+  process.start("git", {"--exec-path"});
+  if (!process.waitForFinished(5000) ||
+      process.exitStatus() != QProcess::NormalExit || process.exitCode() != 0)
+    return QString();
+
+  return QString::fromLocal8Bit(process.readAllStandardOutput()).trimmed();
+}
+
 } // namespace
 
 GitCredential::GitCredential(const QString &name) : mName(name) {}
@@ -108,6 +119,15 @@ QString GitCredential::command() const {
   candidate = QStandardPaths::findExecutable(name);
   if (!candidate.isEmpty()) {
     return candidate;
+  }
+
+  // Git keeps some helpers (e.g. wincred) outside of the PATH
+  QString execPath = gitExecPath();
+  if (!execPath.isEmpty()) {
+    candidate = QStandardPaths::findExecutable(name, QStringList(execPath));
+    if (!candidate.isEmpty()) {
+      return candidate;
+    }
   }
 
 #ifdef Q_OS_WIN
