@@ -39,7 +39,7 @@
     <message>
         <location filename="../src/host/Account.cpp" line="128"/>
         <source>Connection failed</source>
-        <translation type="unfinished">Falha na conexão</translation>
+        <translation>Falha na conexão</translation>
     </message>
     <message>
         <location filename="../src/host/Account.cpp" line="187"/>
@@ -50,7 +50,7 @@
     <message>
         <location filename="../src/host/Account.cpp" line="195"/>
         <source>&lt;b&gt;Note:&lt;/b&gt; Only Basic authentication is currently supported </source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Nota:&lt;/b&gt; no momento, somente a autenticação Basic é compatível </translation>
     </message>
     <message>
         <location filename="../src/host/Account.cpp" line="199"/>
@@ -365,27 +365,27 @@
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="168"/>
         <source>Author</source>
-        <translation type="unfinished"></translation>
+        <translation>Autor</translation>
     </message>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="171"/>
         <source>Committer</source>
-        <translation type="unfinished"></translation>
+        <translation>Committer</translation>
     </message>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="174"/>
         <source>Commit Message:</source>
-        <translation type="unfinished"></translation>
+        <translation>Mensagem do commit:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="181"/>
         <source>Amend</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrigir commit</translation>
     </message>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="182"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
 </context>
 <context>
@@ -408,17 +408,17 @@
     <message>
         <location filename="../src/ui/DetailView.cpp" line="181"/>
         <source>Author/Committer: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Autor/Committer: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/DetailView.cpp" line="185"/>
         <source>Author: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Autor: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/DetailView.cpp" line="187"/>
         <source>Committer: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Committer: %1</translation>
     </message>
 </context>
 <context>
@@ -696,7 +696,7 @@
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="259"/>
         <source>T</source>
-        <translation type="unfinished"></translation>
+        <translation>T</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="283"/>
@@ -764,62 +764,62 @@
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="492"/>
         <source>Abort rebasing</source>
-        <translation type="unfinished"></translation>
+        <translation>Abortar rebase</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="497"/>
         <source>Continue rebasing</source>
-        <translation type="unfinished"></translation>
+        <translation>Continuar rebase</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="502"/>
         <source>Abort Merge</source>
-        <translation type="unfinished">Abortar merge</translation>
+        <translation>Abortar merge</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="580"/>
         <source>%1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="582"/>
         <source>%1 and %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 e %2</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="584"/>
         <source>%1, %2, and %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, %2 e %3</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="691"/>
         <source>Merge</source>
-        <translation type="unfinished"></translation>
+        <translation>Merge</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="701"/>
         <source>Revert</source>
-        <translation type="unfinished">Reverter</translation>
+        <translation>Reverter</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="707"/>
         <source>Cherry-pick</source>
-        <translation type="unfinished"></translation>
+        <translation>Cherry-pick</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="713"/>
         <source>Rebase</source>
-        <translation type="unfinished">Rebase</translation>
+        <translation>Rebase</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="721"/>
         <source>Abort %1</source>
-        <translation type="unfinished">Abortar %1</translation>
+        <translation>Abortar %1</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="813"/>
         <source>Commit Rebase</source>
-        <translation type="unfinished"></translation>
+        <translation>Commit do rebase</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="777"/>
@@ -929,17 +929,17 @@
     <message>
         <location filename="../src/ui/CommitList.cpp" line="1725"/>
         <source>Rename Branch</source>
-        <translation type="unfinished"></translation>
+        <translation>Renomear branch</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitList.cpp" line="1729"/>
         <source>Delete Branch</source>
-        <translation type="unfinished"></translation>
+        <translation>Deletar branch</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitList.cpp" line="1734"/>
         <source>Delete Tag</source>
-        <translation type="unfinished">Deletar Tag</translation>
+        <translation>Deletar Tag</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitList.cpp" line="1738"/>
@@ -981,7 +981,7 @@
     <message>
         <location filename="../src/ui/CommitList.cpp" line="1796"/>
         <source>Checkout</source>
-        <translation type="unfinished">Checkout</translation>
+        <translation>Checkout</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitList.cpp" line="1817"/>
@@ -1052,7 +1052,7 @@
     <message>
         <location filename="../src/ui/CommitToolBar.cpp" line="126"/>
         <source>Show Selected Branch, First Parent Only</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar ramificação selecionada, somente o primeiro pai</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitToolBar.cpp" line="133"/>
@@ -1087,17 +1087,17 @@
     <message>
         <location filename="../src/ui/CommitToolBar.cpp" line="185"/>
         <source>Show Author</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar autor</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitToolBar.cpp" line="195"/>
         <source>Show Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar data</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitToolBar.cpp" line="204"/>
         <source>Show Id</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar Id</translation>
     </message>
 </context>
 <context>
@@ -1168,27 +1168,27 @@
     <message>
         <location filename="../src/cred/CredentialHelper.cpp" line="69"/>
         <source>Caching the credentials in the RAM. Required to enter credentials on every startup</source>
-        <translation type="unfinished"></translation>
+        <translation>Mantém as credenciais em cache na RAM. É necessário informar as credenciais a cada inicialização</translation>
     </message>
     <message>
         <location filename="../src/cred/CredentialHelper.cpp" line="72"/>
         <source>Storing the credentials unencrypted on disk, protected only by filesystem permissions &lt;a href=&quot;https://git-scm.com/docs/git-credential-store&quot;&gt;git-credential-store&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Armazena as credenciais em disco sem criptografia, protegidas apenas pelas permissões do sistema de arquivos &lt;a href=&quot;https://git-scm.com/docs/git-credential-store&quot;&gt;git-credential-store&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../src/cred/CredentialHelper.cpp" line="78"/>
         <source>MacOS credential manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerenciador de credenciais do macOS</translation>
     </message>
     <message>
         <location filename="../src/cred/CredentialHelper.cpp" line="81"/>
         <source>Windows credential manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerenciador de credenciais do Windows</translation>
     </message>
     <message>
         <location filename="../src/cred/CredentialHelper.cpp" line="87"/>
         <source>Store credentials via Secret Service D-Bus (GNOME Keyring, KDE Wallet, or similar)</source>
-        <translation type="unfinished"></translation>
+        <translation>Armazena as credenciais por meio do Secret Service D-Bus (GNOME Keyring, KDE Wallet ou similar)</translation>
     </message>
 </context>
 <context>
@@ -1196,22 +1196,22 @@
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="21"/>
         <source>Datetime source</source>
-        <translation type="unfinished"></translation>
+        <translation>Origem da data e hora</translation>
     </message>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="24"/>
         <source>Current</source>
-        <translation type="unfinished"></translation>
+        <translation>Atual</translation>
     </message>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="26"/>
         <source>Manual</source>
-        <translation type="unfinished"></translation>
+        <translation>Manual</translation>
     </message>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="28"/>
         <source>Original</source>
-        <translation type="unfinished"></translation>
+        <translation>Original</translation>
     </message>
 </context>
 <context>
@@ -1378,23 +1378,24 @@
         <location filename="../src/ui/DetailView.cpp" line="665"/>
         <location filename="../src/ui/DetailView.cpp" line="694"/>
         <source>Author:</source>
-        <translation type="unfinished">Autor:</translation>
+        <translation>Autor:</translation>
     </message>
     <message>
         <location filename="../src/ui/DetailView.cpp" line="679"/>
         <source>reset</source>
-        <translation type="unfinished"></translation>
+        <translation>redefinir</translation>
     </message>
     <message>
         <location filename="../src/ui/DetailView.cpp" line="690"/>
         <source>Here you can set the author used for committing
 These settings will not be saved permanently</source>
-        <translation type="unfinished"></translation>
+        <translation>Aqui você pode definir o autor usado nos commits
+Estas configurações não serão salvas permanentemente</translation>
     </message>
     <message>
         <location filename="../src/ui/DetailView.cpp" line="697"/>
         <source>Email:</source>
-        <translation type="unfinished">E-mail:</translation>
+        <translation>E-mail:</translation>
     </message>
 </context>
 <context>
@@ -1414,7 +1415,7 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/dialogs/DiffPanel.cpp" line="78"/>
         <source>Wrap lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Quebrar linhas</translation>
     </message>
     <message>
         <location filename="../src/dialogs/DiffPanel.cpp" line="85"/>
@@ -1425,7 +1426,7 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/dialogs/DiffPanel.cpp" line="86"/>
         <source>Wrap lines:</source>
-        <translation type="unfinished"></translation>
+        <translation>Quebra de linhas:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/DiffPanel.cpp" line="87"/>
@@ -1475,7 +1476,7 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/tools/DiffTool.cpp" line="32"/>
         <source>External Diff to Working Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Diff externo com a cópia de trabalho</translation>
     </message>
 </context>
 <context>
@@ -1483,7 +1484,7 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/ui/DiffTreeModel.cpp" line="282"/>
         <source>Submodule</source>
-        <translation type="unfinished">Submódulo</translation>
+        <translation>Submódulo</translation>
     </message>
 </context>
 <context>
@@ -1506,22 +1507,22 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="90"/>
         <source>Blame</source>
-        <translation type="unfinished"></translation>
+        <translation>Blame</translation>
     </message>
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="91"/>
         <source>Show Blame Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar editor de blame</translation>
     </message>
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="92"/>
         <source>Diff</source>
-        <translation type="unfinished">Diff</translation>
+        <translation>Diff</translation>
     </message>
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="93"/>
         <source>Show Diff View</source>
-        <translation type="unfinished">Mostrar comparação</translation>
+        <translation>Mostrar comparação</translation>
     </message>
 </context>
 <context>
@@ -1586,7 +1587,7 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="693"/>
         <source>Show whitespace</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar espaços em branco</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="702"/>
@@ -1621,7 +1622,7 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="735"/>
         <source>Whitespace:</source>
-        <translation type="unfinished">Espaço em branco:</translation>
+        <translation>Espaço em branco:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="736"/>
@@ -1786,7 +1787,7 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="345"/>
         <source>(Submodule)</source>
-        <translation type="unfinished"></translation>
+        <translation>(Submódulo)</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="364"/>
@@ -1827,12 +1828,12 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="426"/>
         <source>Save file %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar arquivo %1</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="442"/>
         <source>Open %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir %1</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="197"/>
@@ -1903,63 +1904,63 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="414"/>
         <source>Save Selected Version as ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar versão selecionada como...</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="418"/>
         <source>Select new file directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecionar o diretório do novo arquivo</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="422"/>
         <source>Saving files</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvando arquivos</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="423"/>
         <source>Saving files of selected version to disk</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvando em disco os arquivos da versão selecionada</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="429"/>
         <source>Invalid Blob</source>
-        <translation type="unfinished"></translation>
+        <translation>Blob inválido</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="436"/>
         <source>Open this version</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir esta versão</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="442"/>
         <source>Opening file</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrindo arquivo</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="448"/>
         <source>open file</source>
-        <translation type="unfinished"></translation>
+        <translation>abrir arquivo</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="448"/>
         <source>Blob is invalid.</source>
-        <translation type="unfinished"></translation>
+        <translation>O blob é inválido.</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="474"/>
         <location filename="../src/ui/FileContextMenu.cpp" line="477"/>
         <source>Unable to checkout bare repositories</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível fazer checkout em repositórios bare</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="480"/>
         <source>Unable to open files from bare repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível abrir arquivos de um repositório bare</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="490"/>
         <source>The file is already in the current working directory</source>
-        <translation type="unfinished"></translation>
+        <translation>O arquivo já está no diretório de trabalho atual</translation>
     </message>
     <message>
         <location filename="../src/ui/FileContextMenu.cpp" line="546"/>
@@ -2036,22 +2037,22 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="650"/>
         <source>This file is large (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Este arquivo é grande (%1)</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="651"/>
         <source>This diff has %L1 changed lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Este diff tem %L1 linhas alteradas</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="653"/>
         <source>%1 and isn&apos;t loaded automatically.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 e não é carregado automaticamente.</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="658"/>
         <source>Load Diff</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregar diff</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="855"/>
@@ -2225,7 +2226,7 @@ These settings will not be saved permanently</source>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="89"/>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="108"/>
         <source>Update submodules after pull and clone</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar submódulos após pull e clone</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="124"/>
@@ -2270,37 +2271,37 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="140"/>
         <source>Credential store type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tipo de armazenamento de credenciais:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="141"/>
         <source>Available Credential stores:</source>
-        <translation type="unfinished"></translation>
+        <translation>Armazenamentos de credenciais disponíveis:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="146"/>
         <source>Only allow a single running instance</source>
-        <translation type="unfinished"></translation>
+        <translation>Permitir apenas uma instância em execução</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="149"/>
         <source>Single instance:</source>
-        <translation type="unfinished"></translation>
+        <translation>Instância única:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="269"/>
         <source>No credential store set</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum armazenamento de credenciais definido</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="270"/>
         <source>No credential store is set. Go to the application settings to set the desired credential store</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum armazenamento de credenciais está definido. Acesse as configurações do aplicativo para definir o armazenamento desejado</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="285"/>
         <source>Available Credential stores</source>
-        <translation type="unfinished"></translation>
+        <translation>Armazenamentos de credenciais disponíveis</translation>
     </message>
 </context>
 <context>
@@ -2335,12 +2336,12 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/dialogs/HotkeysPanel.cpp" line="266"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Ação</translation>
     </message>
     <message>
         <location filename="../src/dialogs/HotkeysPanel.cpp" line="269"/>
         <source>Keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Teclas</translation>
     </message>
 </context>
 <context>
@@ -2388,17 +2389,17 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/ui/DiffView/HunkWidget.cpp" line="511"/>
         <source>Discard selected lines?</source>
-        <translation type="unfinished"></translation>
+        <translation>Descartar linhas selecionadas?</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/HunkWidget.cpp" line="515"/>
         <source>Are you sure you want to discard the changes in hunk from line %1 to %2 in &apos;%3&apos;?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tem certeza de que deseja descartar as alterações do trecho da linha %1 à %2 em &apos;%3&apos;?</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/HunkWidget.cpp" line="527"/>
         <source>Discard selected lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Descartar linhas selecionadas</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/HunkWidget.cpp" line="514"/>
@@ -2456,7 +2457,7 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/ui/IgnoreDialog.cpp" line="10"/>
         <source>Ignore Pattern</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorar padrão</translation>
     </message>
 </context>
 <context>
@@ -2473,17 +2474,17 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="76"/>
         <source>Name:</source>
-        <translation type="unfinished">Nome:</translation>
+        <translation>Nome:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="83"/>
         <source>Email:</source>
-        <translation type="unfinished">E-mail:</translation>
+        <translation>E-mail:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/AmendDialog.cpp" line="92"/>
         <source>Commit date:</source>
-        <translation type="unfinished"></translation>
+        <translation>Data do commit:</translation>
     </message>
 </context>
 <context>
@@ -2491,112 +2492,112 @@ These settings will not be saved permanently</source>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="44"/>
         <source>Select one or more commits.</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione um ou mais commits.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="50"/>
         <source>Check out a branch to rebase it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Faça checkout de um branch para executar o rebase nele.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="56"/>
         <source>The branch has no commits.</source>
-        <translation type="unfinished"></translation>
+        <translation>O branch não tem commits.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="80"/>
         <source>The selected commits are not all on the current branch.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nem todos os commits selecionados estão no branch atual.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="87"/>
         <source>The oldest selected commit is a root commit.</source>
-        <translation type="unfinished"></translation>
+        <translation>O commit selecionado mais antigo é um commit raiz.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="94"/>
         <source>The range contains a merge commit.</source>
-        <translation type="unfinished"></translation>
+        <translation>O intervalo contém um commit de merge.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="115"/>
         <source>Interactive Rebase</source>
-        <translation type="unfinished"></translation>
+        <translation>Rebase interativo</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="121"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Ação</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="121"/>
         <source>Commit</source>
-        <translation type="unfinished"></translation>
+        <translation>Commit</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="121"/>
         <source>Message</source>
-        <translation type="unfinished"></translation>
+        <translation>Mensagem</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="121"/>
         <source>Author</source>
-        <translation type="unfinished"></translation>
+        <translation>Autor</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="133"/>
         <source>pick</source>
-        <translation type="unfinished"></translation>
+        <translation>pick</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="134"/>
         <source>reword</source>
-        <translation type="unfinished"></translation>
+        <translation>reword</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="135"/>
         <source>edit</source>
-        <translation type="unfinished">editar</translation>
+        <translation>editar</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="136"/>
         <source>squash</source>
-        <translation type="unfinished"></translation>
+        <translation>squash</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="137"/>
         <source>fixup</source>
-        <translation type="unfinished"></translation>
+        <translation>fixup</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="138"/>
         <source>drop</source>
-        <translation type="unfinished"></translation>
+        <translation>drop</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="167"/>
         <source>Move Up</source>
-        <translation type="unfinished"></translation>
+        <translation>Mover para cima</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="168"/>
         <source>Move Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Mover para baixo</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="175"/>
         <source>Start Rebase</source>
-        <translation type="unfinished"></translation>
+        <translation>Iniciar rebase</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="190"/>
         <source>Commits are replayed top to bottom onto %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Os commits são reaplicados de cima para baixo sobre %1.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/InteractiveRebaseDialog.cpp" line="291"/>
         <source>%1 commits, %2 after rebase</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 commits, %2 após o rebase</translation>
     </message>
 </context>
 <context>
@@ -2605,12 +2606,13 @@ These settings will not be saved permanently</source>
         <location filename="../src/dialogs/HotkeysPanel.cpp" line="333"/>
         <source>The selected key is the same for the following actions:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>A tecla selecionada é a mesma para as seguintes ações:
+%1</translation>
     </message>
     <message>
         <location filename="../src/dialogs/HotkeysPanel.cpp" line="339"/>
         <source>Please press the desired hotkey</source>
-        <translation type="unfinished"></translation>
+        <translation>Pressione a tecla de atalho desejada</translation>
     </message>
 </context>
 <context>
@@ -2746,12 +2748,12 @@ Exemplos
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="726"/>
         <source>Included patterns:</source>
-        <translation type="unfinished"></translation>
+        <translation>Padrões incluídos:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="728"/>
         <source>Excluded patterns:</source>
-        <translation type="unfinished"></translation>
+        <translation>Padrões excluídos:</translation>
     </message>
 </context>
 <context>
@@ -3055,7 +3057,7 @@ Exemplos
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="1023"/>
         <source>Show Double Tree View</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar visualização em duas árvores</translation>
     </message>
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="487"/>
@@ -3079,12 +3081,12 @@ Exemplos
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="502"/>
         <source>Normal</source>
-        <translation type="unfinished"></translation>
+        <translation>Normal</translation>
     </message>
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="502"/>
         <source>Maximize</source>
-        <translation type="unfinished"></translation>
+        <translation>Maximizar</translation>
     </message>
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="521"/>
@@ -3096,7 +3098,7 @@ Exemplos
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="529"/>
         <source>Hide Menu Bar</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocultar barra de menus</translation>
     </message>
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="537"/>
@@ -3227,7 +3229,7 @@ Exemplos
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="646"/>
         <source>Rename Branch</source>
-        <translation type="unfinished"></translation>
+        <translation>Renomear branch</translation>
     </message>
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="654"/>
@@ -3317,7 +3319,7 @@ Exemplos
         <location filename="../src/ui/MenuBar.cpp" line="779"/>
         <source>Pop Stash</source>
         <translatorcomment>Joga fora o stash (mais alto, por padrão) depois de aplicá-lo.</translatorcomment>
-        <translation>Descartar Stash</translation>
+        <translation>Aplicar e remover stash</translation>
     </message>
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="784"/>
@@ -3400,7 +3402,7 @@ Exemplos
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="847"/>
         <source>Support us via Liberapay</source>
-        <translation type="unfinished"></translation>
+        <translation>Apoie-nos pelo Liberapay</translation>
     </message>
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="853"/>
@@ -3435,7 +3437,7 @@ Exemplos
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="885"/>
         <source>Log Debug Messages</source>
-        <translation type="unfinished"></translation>
+        <translation>Registrar mensagens de depuração</translation>
     </message>
     <message>
         <location filename="../src/ui/MenuBar.cpp" line="893"/>
@@ -3770,52 +3772,52 @@ Exemplos
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="37"/>
         <source>Expand all</source>
-        <translation type="unfinished"></translation>
+        <translation>Expandir tudo</translation>
     </message>
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="38"/>
         <source>Collapse all</source>
-        <translation type="unfinished"></translation>
+        <translation>Recolher tudo</translation>
     </message>
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="39"/>
         <source>Staged Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos preparados</translation>
     </message>
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="40"/>
         <source>Unstaged Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos não preparados</translation>
     </message>
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="41"/>
         <source>Committed Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos do commit</translation>
     </message>
     <message>
         <location filename="../src/ui/DoubleTreeWidget.cpp" line="42"/>
         <source>Workdir Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos do diretório de trabalho</translation>
     </message>
     <message>
         <location filename="../src/app/Gittyup.cpp" line="25"/>
         <source>Your global GIT configuration is invalid, Gittyup won&apos;t run properly until this is fixed</source>
-        <translation type="unfinished"></translation>
+        <translation>Sua configuração global do GIT é inválida. O Gittyup não funcionará corretamente até que isso seja corrigido</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffTreeModel.cpp" line="26"/>
         <source>File Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome do arquivo</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffTreeModel.cpp" line="27"/>
         <source>Relative Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Caminho relativo</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffTreeModel.cpp" line="28"/>
         <source>State</source>
-        <translation type="unfinished"></translation>
+        <translation>Estado</translation>
     </message>
 </context>
 <context>
@@ -3832,7 +3834,7 @@ Exemplos
     <message>
         <location filename="../src/ui/ReferenceList.cpp" line="153"/>
         <source>(Not set)</source>
-        <translation type="unfinished"></translation>
+        <translation>(Não definido)</translation>
     </message>
     <message>
         <location filename="../src/ui/ReferenceList.cpp" line="167"/>
@@ -3953,59 +3955,59 @@ Exemplos
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="163"/>
         <source>remote: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>remoto: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="213"/>
         <source>failed to execute pre-push hook: bash not found</source>
-        <translation type="unfinished"></translation>
+        <translation>falha ao executar o hook pre-push: bash não encontrado</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="248"/>
         <source>failed to execute pre-push hook: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>falha ao executar o hook pre-push: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="296"/>
         <source>HTTPS Credentials</source>
-        <translation type="unfinished"></translation>
+        <translation>Credenciais HTTPS</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="296"/>
         <source>SSH Passphrase</source>
-        <translation type="unfinished"></translation>
+        <translation>Frase secreta SSH</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="311"/>
         <source>Username:</source>
-        <translation type="unfinished">Nome do usuário:</translation>
+        <translation>Nome de usuário:</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="312"/>
         <source>Password:</source>
-        <translation type="unfinished">Senha:</translation>
+        <translation>Senha:</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="312"/>
         <source>Passphrase:</source>
-        <translation type="unfinished"></translation>
+        <translation>Frase secreta:</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="327"/>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="375"/>
         <source>authentication canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>autenticação cancelada</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="460"/>
         <source>From %1</source>
-        <translation type="unfinished"></translation>
+        <translation>De %1</translation>
     </message>
     <message>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="460"/>
         <location filename="../src/ui/RemoteCallbacks.cpp" line="502"/>
         <source>To %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Para %1</translation>
     </message>
 </context>
 <context>
@@ -4013,82 +4015,82 @@ Exemplos
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="44"/>
         <source>Push all tags</source>
-        <translation type="unfinished"></translation>
+        <translation>Enviar todas as tags</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="44"/>
         <source>Update existing tags</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar tags existentes</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="52"/>
         <source>Merge</source>
-        <translation type="unfinished"></translation>
+        <translation>Merge</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="53"/>
         <source>Rebase</source>
-        <translation type="unfinished">Rebase</translation>
+        <translation>Rebase</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="54"/>
         <source>Merge (No Fast-forward)</source>
-        <translation type="unfinished">Mesclar (sem avanço rápido)</translation>
+        <translation>Mesclar (sem avanço rápido)</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="55"/>
         <source>Merge (Fast-forward Only)</source>
-        <translation type="unfinished">Mesclar (avanço rápido)</translation>
+        <translation>Mesclar (avanço rápido)</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="63"/>
         <source>Set upstream</source>
-        <translation type="unfinished"></translation>
+        <translation>Definir upstream</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="64"/>
         <source>Force</source>
-        <translation type="unfinished"></translation>
+        <translation>Forçar</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="120"/>
         <source>Remote Reference:</source>
-        <translation type="unfinished"></translation>
+        <translation>Referência remota:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="86"/>
         <source>Prune references</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover referências obsoletas</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="93"/>
         <source>Fetch</source>
-        <translation type="unfinished">Fetch</translation>
+        <translation>Fetch</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="97"/>
         <source>Pull</source>
-        <translation type="unfinished">Pull</translation>
+        <translation>Pull</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="101"/>
         <source>Push</source>
-        <translation type="unfinished">Push</translation>
+        <translation>Push</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="107"/>
         <source>Remote:</source>
-        <translation type="unfinished"></translation>
+        <translation>Remoto:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="109"/>
         <source>Reference:</source>
-        <translation type="unfinished">Referência:</translation>
+        <translation>Referência:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteDialog.cpp" line="111"/>
         <source>Action:</source>
-        <translation type="unfinished">Açao:</translation>
+        <translation>Açao:</translation>
     </message>
 </context>
 <context>
@@ -4096,42 +4098,42 @@ Exemplos
     <message>
         <location filename="../src/dialogs/CloneDialog.cpp" line="41"/>
         <source>Remote Repository URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL do repositório remoto</translation>
     </message>
     <message>
         <location filename="../src/dialogs/CloneDialog.cpp" line="44"/>
         <source>Choose protocol to authenticate with the remote.</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolha o protocolo de autenticação com o remoto.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/CloneDialog.cpp" line="45"/>
         <source>Enter the URL of the remote repository or browse for a local directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Digite a URL do repositório remoto ou procure um diretório local</translation>
     </message>
     <message>
         <location filename="../src/dialogs/CloneDialog.cpp" line="72"/>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location filename="../src/dialogs/CloneDialog.cpp" line="74"/>
         <source>Choose Directory</source>
-        <translation type="unfinished">Escolha o diretório</translation>
+        <translation>Escolha o diretório</translation>
     </message>
     <message>
         <location filename="../src/dialogs/CloneDialog.cpp" line="96"/>
         <source>Examples of valid URLs include:&lt;table cellspacing=&apos;8&apos;&gt;&lt;tr&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;HTTPS&lt;/b&gt;&lt;/td&gt;&lt;td&gt;https://hostname/path/to/repo.git&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;SSH&lt;/b&gt;&lt;/td&gt;&lt;td&gt;git@hostname:path/to/repo.git&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;Git&lt;/b&gt;&lt;/td&gt;&lt;td&gt;git://hostname/path/to/repo.git&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;Local&lt;/b&gt;&lt;/td&gt;&lt;td&gt;/path/to/repo, C:\path\to\repo&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Exemplos de URLs válidas:&lt;table cellspacing=&apos;8&apos;&gt;&lt;tr&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;HTTPS&lt;/b&gt;&lt;/td&gt;&lt;td&gt;https://hostname/path/to/repo.git&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;SSH&lt;/b&gt;&lt;/td&gt;&lt;td&gt;git@hostname:path/to/repo.git&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;Git&lt;/b&gt;&lt;/td&gt;&lt;td&gt;git://hostname/path/to/repo.git&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;Local&lt;/b&gt;&lt;/td&gt;&lt;td&gt;/path/to/repo, C:\path\to\repo&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</translation>
     </message>
     <message>
         <location filename="../src/dialogs/CloneDialog.cpp" line="110"/>
         <source>Protocol:</source>
-        <translation type="unfinished"></translation>
+        <translation>Protocolo:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/CloneDialog.cpp" line="111"/>
         <source>URL:</source>
-        <translation type="unfinished">URL:</translation>
+        <translation>URL:</translation>
     </message>
 </context>
 <context>
@@ -4139,12 +4141,12 @@ Exemplos
     <message>
         <location filename="../src/dialogs/RemoteTableModel.cpp" line="57"/>
         <source>Name</source>
-        <translation type="unfinished">Nome</translation>
+        <translation>Nome</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RemoteTableModel.cpp" line="59"/>
         <source>URL</source>
-        <translation type="unfinished">URL</translation>
+        <translation>URL</translation>
     </message>
 </context>
 <context>
@@ -4152,17 +4154,17 @@ Exemplos
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="203"/>
         <source>Delete Remote?</source>
-        <translation type="unfinished"></translation>
+        <translation>Deletar remoto?</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="204"/>
         <source>Are you sure you want to delete &apos;%1&apos;?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tem certeza de que deseja excluir &apos;%1&apos;?</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="209"/>
         <source>Delete</source>
-        <translation type="unfinished">Deletar</translation>
+        <translation>Deletar</translation>
     </message>
 </context>
 <context>
@@ -4170,12 +4172,12 @@ Exemplos
     <message>
         <location filename="../src/dialogs/RenameBranchDialog.cpp" line="33"/>
         <source>Name:</source>
-        <translation type="unfinished">Nome:</translation>
+        <translation>Nome:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/RenameBranchDialog.cpp" line="38"/>
         <source>Rename Branch</source>
-        <translation type="unfinished"></translation>
+        <translation>Renomear branch</translation>
     </message>
 </context>
 <context>
@@ -4183,7 +4185,7 @@ Exemplos
     <message>
         <location filename="../src/ui/SideBar.cpp" line="315"/>
         <source>Connecting</source>
-        <translation type="unfinished">Conectando</translation>
+        <translation>Conectando</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="339"/>
@@ -4207,22 +4209,22 @@ Exemplos
         <location filename="../src/ui/SideBar.cpp" line="359"/>
         <location filename="../src/ui/SideBar.cpp" line="368"/>
         <source>none</source>
-        <translation type="unfinished"></translation>
+        <translation>nenhum</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="95"/>
         <source>Clone Repository</source>
-        <translation type="unfinished">Clonar repositório</translation>
+        <translation>Clonar repositório</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="97"/>
         <source>Open Existing Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir repositório existente</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="99"/>
         <source>Initialize New Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Iniciar novo repositório</translation>
     </message>
 </context>
 <context>
@@ -4230,133 +4232,133 @@ Exemplos
     <message>
         <location filename="../src/ui/RepoView.cpp" line="181"/>
         <source>Indexing...</source>
-        <translation type="unfinished"></translation>
+        <translation>Indexando...</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="189"/>
         <source>Search</source>
-        <translation type="unfinished">Procurar</translation>
+        <translation>Buscar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="195"/>
         <source>Indexer Crashed</source>
-        <translation type="unfinished"></translation>
+        <translation>O indexador parou de funcionar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="322"/>
         <source>Stage Directory?</source>
-        <translation type="unfinished"></translation>
+        <translation>Preparar diretório?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="323"/>
         <source>Are you sure you want to stage &apos;%1&apos;?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tem certeza de que deseja preparar &apos;%1&apos;?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="324"/>
         <source>This will result in the addition of %1 files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Isso resultará na adição de %1 arquivos.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="326"/>
         <source>more than 100</source>
-        <translation type="unfinished"></translation>
+        <translation>mais de 100</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="330"/>
         <source>Stage Directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Preparar diretório</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="333"/>
         <source>Stop prompting to stage directories</source>
-        <translation type="unfinished"></translation>
+        <translation>Não perguntar mais ao preparar diretórios</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="349"/>
         <source>Stage Large File?</source>
-        <translation type="unfinished"></translation>
+        <translation>Preparar arquivo grande?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="351"/>
         <source>Are you sure you want to stage &apos;%1&apos; with a size of %2?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tem certeza de que deseja preparar &apos;%1&apos;, com o tamanho de %2?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="356"/>
         <source>Stage</source>
-        <translation type="unfinished">Stage</translation>
+        <translation>Stage</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="360"/>
         <source>Track with LFS</source>
-        <translation type="unfinished"></translation>
+        <translation>Rastrear com LFS</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="363"/>
         <source>This repository has LFS enabled. Do you want to track the file with LFS instead?</source>
-        <translation type="unfinished"></translation>
+        <translation>Este repositório tem o LFS ativado. Deseja rastrear o arquivo com o LFS?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="367"/>
         <source>Stop prompting to stage large files</source>
-        <translation type="unfinished"></translation>
+        <translation>Não perguntar mais ao preparar arquivos grandes</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="410"/>
         <source>Esc</source>
-        <translation type="unfinished">Esc</translation>
+        <translation>Esc</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="416"/>
         <source>stage</source>
-        <translation type="unfinished"></translation>
+        <translation>stage</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="421"/>
         <source>Git LFS was not found on the PATH. &lt;a href=&apos;https://git-lfs.github.com&apos;&gt;Install Git LFS&lt;/a&gt; to use LFS integration.</source>
-        <translation type="unfinished"></translation>
+        <translation>O Git LFS não foi encontrado no PATH. &lt;a href=&apos;https://git-lfs.github.com&apos;&gt;Instale o Git LFS&lt;/a&gt; para usar a integração com o LFS.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="468"/>
         <source>untracked file</source>
-        <translation type="unfinished"></translation>
+        <translation>arquivo não rastreado</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="469"/>
         <source>untracked files</source>
-        <translation type="unfinished"></translation>
+        <translation>arquivos não rastreados</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="472"/>
         <source>Remove Untracked Files</source>
-        <translation type="unfinished">Remover arquivos não rastreados</translation>
+        <translation>Remover arquivos não rastreados</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="473"/>
         <source>Remove %1 %2?</source>
-        <translation type="unfinished">Remover %1 %2?</translation>
+        <translation>Remover %1 %2?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="476"/>
         <source>This action cannot be undone.</source>
-        <translation type="unfinished">Essa ação não pode ser desfeita.</translation>
+        <translation>Essa ação não pode ser desfeita.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="479"/>
         <source>Remove</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="708"/>
         <location filename="../src/ui/RepoView.cpp" line="724"/>
         <source>Certificate Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro de certificado</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="709"/>
         <source>SSL verification disabled for this repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificação SSL desativada para este repositório</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="711"/>
@@ -4364,12 +4366,15 @@ Exemplos
   sslVerify = false
 
 was added to %1/config</source>
-        <translation type="unfinished"></translation>
+        <translation>[http]
+  sslVerify = false
+
+foi adicionado a %1/config</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="725"/>
         <source>SSL verification disabled for all git repositories</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificação SSL desativada para todos os repositórios git</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="727"/>
@@ -4377,220 +4382,223 @@ was added to %1/config</source>
   sslVerify = false
 
 was added to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>[http]
+  sslVerify = false
+
+foi adicionado a %1</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="751"/>
         <source>Pull Request</source>
-        <translation type="unfinished"></translation>
+        <translation>Pull Request</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="751"/>
         <source>Create</source>
-        <translation type="unfinished">Criar</translation>
+        <translation>Criar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="752"/>
         <source>create pull request</source>
-        <translation type="unfinished"></translation>
+        <translation>criar pull request</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="766"/>
         <location filename="../src/ui/RepoView.cpp" line="776"/>
         <location filename="../src/ui/RepoView.cpp" line="799"/>
         <source>Git LFS</source>
-        <translation type="unfinished">Git LFS</translation>
+        <translation>Git LFS</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="766"/>
         <source>Initialize</source>
-        <translation type="unfinished">Inicializar</translation>
+        <translation>Inicializar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="768"/>
         <source>initialize</source>
-        <translation type="unfinished"></translation>
+        <translation>inicializar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="772"/>
         <source>Git LFS initialized.</source>
-        <translation type="unfinished"></translation>
+        <translation>Git LFS inicializado.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="776"/>
         <source>Deinitialize</source>
-        <translation type="unfinished">Desinicializar</translation>
+        <translation>Desinicializar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="778"/>
         <source>deinitialize</source>
-        <translation type="unfinished"></translation>
+        <translation>desinicializar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="782"/>
         <source>Git LFS Deinitialized.</source>
-        <translation type="unfinished"></translation>
+        <translation>Git LFS desinicializado.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="787"/>
         <source>Lock</source>
-        <translation type="unfinished">Bloquear</translation>
+        <translation>Bloquear</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="787"/>
         <source>Unlock</source>
-        <translation type="unfinished">Desbloquear</translation>
+        <translation>Desbloquear</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="792"/>
         <location filename="../src/ui/RepoView.cpp" line="915"/>
         <source>Unable to %1 &apos;%2&apos; - %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha na operação %1 &apos;%2&apos; - %3</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="914"/>
         <source>Unable to %1 - %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha na operação %1 - %2</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="959"/>
         <source>%1 remotes</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 remotos</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="960"/>
         <source>Fetch All</source>
-        <translation type="unfinished">Fetch tudo</translation>
+        <translation>Fetch tudo</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="988"/>
         <source>Fetch</source>
-        <translation type="unfinished">Fetch</translation>
+        <translation>Fetch</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="990"/>
         <location filename="../src/ui/RepoView.cpp" line="1086"/>
         <location filename="../src/ui/RepoView.cpp" line="1674"/>
         <source>&lt;i&gt;no remote&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;nenhum remoto&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="997"/>
         <source>Unable to fetch. No upstream is configured for the current branch, and there isn&apos;t a remote called &apos;origin&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível buscar. Nenhum upstream está configurado para o branch atual e não há um remoto chamado &apos;origin&apos;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1011"/>
         <location filename="../src/ui/RepoView.cpp" line="2519"/>
         <source>Fetch canceled.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fetch cancelado.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1013"/>
         <source>fetch from</source>
-        <translation type="unfinished"></translation>
+        <translation>buscar de</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1020"/>
         <source>You may disable ssl verification &lt;a href=&apos;action:sslverifyrepo&apos;&gt;for this repository&lt;/a&gt; or overall disable ssl verification &lt;a href=&apos;action:sslverifygit&apos;&gt;for all repositories&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você pode desativar a verificação SSL &lt;a href=&apos;action:sslverifyrepo&apos;&gt;para este repositório&lt;/a&gt; ou &lt;a href=&apos;action:sslverifygit&apos;&gt;para todos os repositórios&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1030"/>
         <location filename="../src/ui/RepoView.cpp" line="1742"/>
         <location filename="../src/ui/RepoView.cpp" line="1792"/>
         <source>Everything up-to-date.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tudo está atualizado.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1085"/>
         <location filename="../src/ui/RepoView.cpp" line="1190"/>
         <location filename="../src/ui/RepoView.cpp" line="2233"/>
         <source>&lt;i&gt;no branch&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;nenhum branch&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1087"/>
         <source>%1 from %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 de %2</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1088"/>
         <source>Pull</source>
-        <translation type="unfinished">Pull</translation>
+        <translation>Pull</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1157"/>
         <source>&lt;i&gt;no upstream&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;nenhum upstream&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1180"/>
         <source>Merge</source>
-        <translation type="unfinished"></translation>
+        <translation>Merge</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1181"/>
         <source>%1 into %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 em %2</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1183"/>
         <source>Fast-forward</source>
-        <translation type="unfinished"></translation>
+        <translation>Fast-forward</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1184"/>
         <source>%2 to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%2 para %1</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1186"/>
         <location filename="../src/ui/RepoView.cpp" line="1506"/>
         <source>Rebase</source>
-        <translation type="unfinished">Rebase</translation>
+        <translation>Rebase</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1187"/>
         <source>%2 on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%2 sobre %1</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1196"/>
         <source>The repository is empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>O repositório está vazio.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1204"/>
         <location filename="../src/ui/RepoView.cpp" line="1726"/>
         <source>The current branch &apos;%1&apos; has no upstream branch.</source>
-        <translation type="unfinished"></translation>
+        <translation>O branch atual &apos;%1&apos; não tem um branch upstream.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1210"/>
         <location filename="../src/ui/RepoView.cpp" line="2488"/>
         <source>Already up-to-date.</source>
-        <translation type="unfinished"></translation>
+        <translation>Já está atualizado.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1215"/>
         <source>Unable to fast-forward.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível fazer fast-forward.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1251"/>
         <source>fast-forward</source>
-        <translation type="unfinished"></translation>
+        <translation>fast-forward</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1264"/>
         <source>You may be able to reconcile your changes with the conflicting files by &lt;a href=&apos;action:stash&apos;&gt;stashing&lt;/a&gt; before you &lt;a href=&apos;%1&apos;&gt;fast-forward&lt;/a&gt;. Then &lt;a href=&apos;action:unstash&apos;&gt;unstash&lt;/a&gt; to restore your changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Talvez seja possível conciliar suas alterações com os arquivos em conflito fazendo &lt;a href=&apos;action:stash&apos;&gt;stash&lt;/a&gt; antes do &lt;a href=&apos;%1&apos;&gt;fast-forward&lt;/a&gt;. Depois, &lt;a href=&apos;action:unstash&apos;&gt;desfaça o stash&lt;/a&gt; para restaurar suas alterações.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1276"/>
         <source>If you want to create a new merge commit instead of fast-forwarding, you can &lt;a href=&apos;%1&apos;&gt;merge without fast-forwarding &lt;/a&gt; instead.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se quiser criar um novo commit de merge em vez de fazer fast-forward, você pode &lt;a href=&apos;%1&apos;&gt;fazer merge sem fast-forward&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1296"/>
@@ -4598,56 +4606,56 @@ was added to %1</source>
         <location filename="../src/ui/RepoView.cpp" line="1378"/>
         <location filename="../src/ui/RepoView.cpp" line="1390"/>
         <source>merge</source>
-        <translation type="unfinished">merge</translation>
+        <translation>merge</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1303"/>
         <location filename="../src/ui/RepoView.cpp" line="1523"/>
         <source>You may be able to rebase by &lt;a href=&apos;action:stash&apos;&gt;stashing&lt;/a&gt; before trying to &lt;a href=&apos;action:merge&apos;&gt;merge&lt;/a&gt;. Then &lt;a href=&apos;action:unstash&apos;&gt;unstash&lt;/a&gt; to restore your changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Talvez seja possível fazer o rebase usando &lt;a href=&apos;action:stash&apos;&gt;stash&lt;/a&gt; antes de tentar o &lt;a href=&apos;action:merge&apos;&gt;merge&lt;/a&gt;. Depois, &lt;a href=&apos;action:unstash&apos;&gt;desfaça o stash&lt;/a&gt; para restaurar suas alterações.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1378"/>
         <location filename="../src/ui/RepoView.cpp" line="1409"/>
         <location filename="../src/ui/RepoView.cpp" line="1432"/>
         <source>Abort</source>
-        <translation type="unfinished">Abortar</translation>
+        <translation>Abortar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1379"/>
         <source>Some merged files have unstaged changes</source>
-        <translation type="unfinished"></translation>
+        <translation>Alguns arquivos mesclados têm alterações não preparadas</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1380"/>
         <source>abort merge</source>
-        <translation type="unfinished"></translation>
+        <translation>abortar merge</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1394"/>
         <location filename="../src/ui/RepoView.cpp" line="1548"/>
         <location filename="../src/ui/RepoView.cpp" line="1553"/>
         <source>revert</source>
-        <translation type="unfinished"></translation>
+        <translation>revert</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1399"/>
         <location filename="../src/ui/RepoView.cpp" line="1598"/>
         <location filename="../src/ui/RepoView.cpp" line="1603"/>
         <source>cherry-pick</source>
-        <translation type="unfinished"></translation>
+        <translation>cherry-pick</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1405"/>
         <location filename="../src/ui/RepoView.cpp" line="1444"/>
         <location filename="../src/ui/RepoView.cpp" line="1460"/>
         <source>rebase</source>
-        <translation type="unfinished"></translation>
+        <translation>rebase</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1424"/>
         <source>Continue ongoing rebase</source>
-        <translation type="unfinished"></translation>
+        <translation>Continuar o rebase em andamento</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1424"/>
@@ -4657,386 +4665,388 @@ was added to %1</source>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1432"/>
         <source>Invalid head.</source>
-        <translation type="unfinished"></translation>
+        <translation>HEAD inválido.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1450"/>
         <source>You may be able to rebase by &lt;a href=&apos;action:stash&apos;&gt;stashing&lt;/a&gt; before trying to &lt;a href=&apos;action:rebase&apos;&gt;rebase&lt;/a&gt;. Then &lt;a href=&apos;action:unstash&apos;&gt;unstash&lt;/a&gt; to restore your changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Talvez seja possível fazer o rebase usando &lt;a href=&apos;action:stash&apos;&gt;stash&lt;/a&gt; antes de tentar o &lt;a href=&apos;action:rebase&apos;&gt;rebase&lt;/a&gt;. Depois, &lt;a href=&apos;action:unstash&apos;&gt;desfaça o stash&lt;/a&gt; para restaurar suas alterações.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1467"/>
         <location filename="../src/ui/RepoView.cpp" line="1488"/>
         <source>%1/%2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1/%2</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1468"/>
         <source>%1 - %2</source>
-        <translation type="unfinished">%1 - %2</translation>
+        <translation>%1 - %2</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1469"/>
         <source>Apply</source>
-        <translation type="unfinished">Aplique</translation>
+        <translation>Aplique</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1493"/>
         <source>%1 - %2 &lt;i&gt;already applied&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 - %2 &lt;i&gt;já aplicado&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1494"/>
         <source>%1 - %2 as %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 - %2 como %3</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1516"/>
         <location filename="../src/ui/RepoView.cpp" line="1536"/>
         <location filename="../src/ui/RepoView.cpp" line="2974"/>
         <source>squash</source>
-        <translation type="unfinished"></translation>
+        <translation>squash</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1544"/>
         <source>Revert</source>
-        <translation type="unfinished">Reverter</translation>
+        <translation>Reverter</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1561"/>
         <source>Revert &quot;%1&quot;
 
 This reverts commit %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Reverter &quot;%1&quot;
+
+Isto reverte o commit %2.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1592"/>
         <source>&lt;i&gt;detached HEAD&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;HEAD separado&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1593"/>
         <source>%1 on %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 em %2</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1594"/>
         <source>Cherry-pick</source>
-        <translation type="unfinished"></translation>
+        <translation>Cherry-pick</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1639"/>
         <source>Are you sure you want to force push?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tem certeza de que deseja fazer um push forçado?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1645"/>
         <source>The remote will lose any commits that are reachable only from the overwritten reference. Dropped commits may be unexpectedly reintroduced by clones that already contain those commits locally.</source>
-        <translation type="unfinished"></translation>
+        <translation>O remoto perderá todos os commits acessíveis apenas pela referência sobrescrita. Os commits descartados podem ser reintroduzidos inesperadamente por clones que já os contenham localmente.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1650"/>
         <source>Force Push</source>
-        <translation type="unfinished"></translation>
+        <translation>Push forçado</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1671"/>
         <source>&lt;i&gt;no reference&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;nenhuma referência&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1682"/>
         <source>Push</source>
-        <translation type="unfinished">Push</translation>
+        <translation>Push</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1682"/>
         <source>Push (Force)</source>
-        <translation type="unfinished"></translation>
+        <translation>Push (forçado)</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1683"/>
         <location filename="../src/ui/RepoView.cpp" line="2292"/>
         <source>%1 to %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 para %2</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1687"/>
         <location filename="../src/ui/RepoView.cpp" line="2234"/>
         <source>You are not currently on a branch.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você não está em um branch no momento.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1690"/>
         <source>Create a commit to add the default &apos;%1&apos; branch.</source>
-        <translation type="unfinished"></translation>
+        <translation>Crie um commit para adicionar o branch padrão &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1694"/>
         <source>You can &lt;a href=&apos;action:checkout&apos;&gt;checkout&lt;/a&gt; a branch then &lt;a href=&apos;action:push&apos;&gt;push&lt;/a&gt; again, or &lt;a href=&apos;action:push-to&apos;&gt;push to an explicit branch&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você pode fazer &lt;a href=&apos;action:checkout&apos;&gt;checkout&lt;/a&gt; de um branch e então fazer &lt;a href=&apos;action:push&apos;&gt;push&lt;/a&gt; novamente, ou fazer &lt;a href=&apos;action:push-to&apos;&gt;push para um branch específico&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1704"/>
         <source>The current branch &apos;%1&apos; has no default remote.</source>
-        <translation type="unfinished"></translation>
+        <translation>O branch atual &apos;%1&apos; não tem um remoto padrão.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1707"/>
         <source>You may want to &lt;a href=&apos;action:add-remote?name=origin&apos;&gt;add a remote named &apos;origin&apos;&lt;/a&gt;. Then &lt;a href=&apos;action:push?set-upstream=true&apos;&gt;push and set the current branch&apos;s upstream&lt;/a&gt; to begin tracking a remote branch called &apos;origin/%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Talvez você queira &lt;a href=&apos;action:add-remote?name=origin&apos;&gt;adicionar um remoto chamado &apos;origin&apos;&lt;/a&gt;. Depois, &lt;a href=&apos;action:push?set-upstream=true&apos;&gt;faça push e defina o upstream do branch atual&lt;/a&gt; para começar a rastrear um branch remoto chamado &apos;origin/%1&apos;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1714"/>
         <source>You can also &lt;a href=&apos;action:push-to&apos;&gt;push to an explicit URL&lt;/a&gt; if you don&apos;t want to track a remote branch.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você também pode &lt;a href=&apos;action:push-to&apos;&gt;fazer push para uma URL específica&lt;/a&gt; se não quiser rastrear um branch remoto.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1727"/>
         <source>To begin tracking a remote branch called &apos;%1&apos;, &lt;a href=&apos;action:push?set-upstream=true&apos;&gt;push and set the current branch&apos;s upstream&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Para começar a rastrear um branch remoto chamado &apos;%1&apos;, &lt;a href=&apos;action:push?set-upstream=true&apos;&gt;faça push e defina o upstream do branch atual&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1731"/>
         <source>To push without setting up tracking information, &lt;a href=&apos;action:push?ref=%1&apos;&gt;push &apos;%2&apos;&lt;/a&gt; explicitly.</source>
-        <translation type="unfinished"></translation>
+        <translation>Para fazer push sem configurar o rastreamento, &lt;a href=&apos;action:push?ref=%1&apos;&gt;faça push de &apos;%2&apos;&lt;/a&gt; explicitamente.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1754"/>
         <source>Push canceled.</source>
-        <translation type="unfinished">Push cancelado.</translation>
+        <translation>Push cancelado.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1758"/>
         <source>push to</source>
-        <translation type="unfinished"></translation>
+        <translation>push para</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1762"/>
         <source>The tag update may cause the remote to lose commits.</source>
-        <translation type="unfinished"></translation>
+        <translation>A atualização da tag pode fazer com que o remoto perca commits.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1764"/>
         <source>If you want to risk the remote losing commits, you can &lt;a href=&apos;action:push?ref=%1&amp;to=%2&amp;force=true&apos;&gt;force push&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se quiser correr o risco de o remoto perder commits, você pode &lt;a href=&apos;action:push?ref=%1&amp;to=%2&amp;force=true&apos;&gt;fazer um push forçado&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1842"/>
         <source>Commit?</source>
-        <translation type="unfinished"></translation>
+        <translation>Fazer commit?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1843"/>
         <source>Are you sure you want to commit on a detached HEAD?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tem certeza de que deseja fazer commit em um HEAD separado?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1849"/>
         <source>&lt;p&gt;You are in a detached HEAD state. You can still commit, but the new commit will not be reachable from any branch. If you want to commit to an existing branch, checkout the branch first.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Você está no estado de HEAD separado. Ainda é possível fazer commit, mas o novo commit não será acessível a partir de nenhum branch. Se quiser fazer commit em um branch existente, faça checkout do branch primeiro.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1854"/>
         <location filename="../src/ui/RepoView.cpp" line="1865"/>
         <source>Commit</source>
-        <translation type="unfinished">Commitar</translation>
+        <translation>Commit</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1864"/>
         <location filename="../src/ui/RepoView.cpp" line="1997"/>
         <source>&lt;i&gt;no commit&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;nenhum commit&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1870"/>
         <source>commit</source>
-        <translation type="unfinished"></translation>
+        <translation>commit</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1878"/>
         <source>This commit was signed with a generated user name and email.</source>
-        <translation type="unfinished"></translation>
+        <translation>Este commit foi assinado com um nome de usuário e um e-mail gerados automaticamente.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1880"/>
         <source>Consider setting the user name and email in &lt;a href=&apos;action:config?global=true&apos;&gt;global settings&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Considere definir o nome de usuário e o e-mail nas &lt;a href=&apos;action:config?global=true&apos;&gt;configurações globais&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1882"/>
         <source>If you want to limit the name and email settings to this repository, &lt;a href=&apos;action:config&apos;&gt;edit repository settings&lt;/a&gt; instead.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se quiser limitar as configurações de nome e e-mail a este repositório, &lt;a href=&apos;action:config&apos;&gt;edite as configurações do repositório&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1886"/>
         <source>After settings have been updated, &lt;a href=&apos;action:amend&apos;&gt; amend this commit&lt;/a&gt; to record the new user name and email.</source>
-        <translation type="unfinished"></translation>
+        <translation>Depois de atualizar as configurações, &lt;a href=&apos;action:amend&apos;&gt;corrija este commit&lt;/a&gt; para registrar o novo nome de usuário e e-mail.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1927"/>
         <source>file</source>
-        <translation type="unfinished"></translation>
+        <translation>arquivo</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1927"/>
         <source>files</source>
-        <translation type="unfinished"></translation>
+        <translation>arquivos</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1928"/>
         <source>%1 - %2 %3</source>
-        <translation type="unfinished">%1 - %2 %3 {1 ?}</translation>
+        <translation>%1 - %2 %3</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1929"/>
         <location filename="../src/ui/RepoView.cpp" line="2004"/>
         <source>Checkout</source>
-        <translation type="unfinished">Checkout</translation>
+        <translation>Checkout</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1951"/>
         <source>Checkout Detached HEAD?</source>
-        <translation type="unfinished"></translation>
+        <translation>Fazer checkout com HEAD separado?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1953"/>
         <source>Checkout Detached HEAD</source>
-        <translation type="unfinished"></translation>
+        <translation>Checkout com HEAD separado</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1962"/>
         <source>Checking out remote branch &apos;%1&apos; will result in a detached HEAD state. Do you want to reset the existing local branch &apos;%2&apos; to this commit instead?</source>
-        <translation type="unfinished"></translation>
+        <translation>Fazer checkout do branch remoto &apos;%1&apos; resultará no estado de HEAD separado. Deseja, em vez disso, resetar o branch local existente &apos;%2&apos; para este commit?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1968"/>
         <source>Reset Local Branch</source>
-        <translation type="unfinished"></translation>
+        <translation>Resetar branch local</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1974"/>
         <source>Checking out remote branch &apos;%1&apos; will result in a detached HEAD state. Do you want to create a new local branch called &apos;%2&apos; to track it instead?</source>
-        <translation type="unfinished"></translation>
+        <translation>Fazer checkout do branch remoto &apos;%1&apos; resultará no estado de HEAD separado. Deseja, em vez disso, criar um novo branch local chamado &apos;%2&apos; para rastreá-lo?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1979"/>
         <source>Create a local branch to start tracking remote changes and make new commits. Check out the detached HEAD to temporarily put your working directory into the state of the remote branch.</source>
-        <translation type="unfinished"></translation>
+        <translation>Crie um branch local para começar a rastrear as alterações remotas e fazer novos commits. Faça checkout com HEAD separado para colocar temporariamente seu diretório de trabalho no estado do branch remoto.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1984"/>
         <source>Create Local Branch</source>
-        <translation type="unfinished"></translation>
+        <translation>Criar branch local</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2009"/>
         <source>checkout</source>
-        <translation type="unfinished"></translation>
+        <translation>checkout</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2021"/>
         <source>You may be able to reconcile your changes with the conflicting files by &lt;a href=&apos;action:stash&apos;&gt;stashing&lt;/a&gt; before you &lt;a href=&apos;action:checkout?%1&apos;&gt;checkout &apos;%2&apos;&lt;/a&gt;. Then &lt;a href=&apos;action:unstash&apos;&gt;unstash&lt;/a&gt; to restore your changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Talvez seja possível conciliar suas alterações com os arquivos em conflito fazendo &lt;a href=&apos;action:stash&apos;&gt;stash&lt;/a&gt; antes do &lt;a href=&apos;action:checkout?%1&apos;&gt;checkout de &apos;%2&apos;&lt;/a&gt;. Depois, &lt;a href=&apos;action:unstash&apos;&gt;desfaça o stash&lt;/a&gt; para restaurar suas alterações.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2048"/>
         <source>New Branch</source>
-        <translation type="unfinished"></translation>
+        <translation>Novo branch</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2051"/>
         <source>create new branch</source>
-        <translation type="unfinished"></translation>
+        <translation>criar novo branch</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2089"/>
         <source>(no branch)</source>
-        <translation type="unfinished"></translation>
+        <translation>(nenhum branch)</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2090"/>
         <source>WIP on %1: %2 %3</source>
-        <translation type="unfinished"></translation>
+        <translation>WIP em %1: %2 %3</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2101"/>
         <source>&lt;i&gt;working directory&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;diretório de trabalho&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2102"/>
         <source>Stash</source>
-        <translation type="unfinished"></translation>
+        <translation>Stash</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2106"/>
         <source>stash</source>
-        <translation type="unfinished"></translation>
+        <translation>stash</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2119"/>
         <source>Apply Stash</source>
-        <translation type="unfinished"></translation>
+        <translation>Aplicar stash</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2121"/>
         <source>apply stash</source>
-        <translation type="unfinished"></translation>
+        <translation>aplicar stash</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2133"/>
         <source>Drop Stash</source>
-        <translation type="unfinished"></translation>
+        <translation>Descartar stash</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2135"/>
         <source>drop stash</source>
-        <translation type="unfinished"></translation>
+        <translation>descartar stash</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2150"/>
         <source>Pop Stash</source>
         <translatorcomment>Joga fora o Stash (mais alto, por padrão) depois de aplicá-lo.</translatorcomment>
-        <translation>Descartar Stash</translation>
+        <translation>Aplicar e remover stash</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2152"/>
         <source>pop stash</source>
         <translatorcomment>Joga fora o stash (mais alto, por padrão) depois de aplicá-lo.</translatorcomment>
-        <translation>descartar stash</translation>
+        <translation>aplicar e remover stash</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2175"/>
         <source>%1 as %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 como %2</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2176"/>
         <source>Tag</source>
-        <translation type="unfinished">Etiquetas</translation>
+        <translation>Etiquetas</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2178"/>
         <source>tag</source>
-        <translation type="unfinished"></translation>
+        <translation>tag</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2214"/>
         <location filename="../src/ui/RepoView.cpp" line="2291"/>
         <source>Amend</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrigir commit</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2217"/>
         <source>Amending commit %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrigindo o commit %1</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2224"/>
         <source>%1 to %2</source>
         <comment>update ref</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 para %2</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2232"/>
@@ -5046,171 +5056,171 @@ This reverts commit %2.</source>
         <location filename="../src/ui/RepoView.cpp" line="2349"/>
         <location filename="../src/ui/RepoView.cpp" line="2421"/>
         <source>Reset</source>
-        <translation type="unfinished">Resetar</translation>
+        <translation>Resetar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2254"/>
         <source>Are you sure you want to reset &apos;%1&apos; to &apos;%2&apos;?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tem certeza de que deseja resetar &apos;%1&apos; para &apos;%2&apos;?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2261"/>
         <source>&lt;p&gt;Some commits may become unreachable from the current branch.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Alguns commits podem ficar inacessíveis a partir do branch atual.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2267"/>
         <source>&lt;p&gt;Resetting will cause you to lose uncommitted changes. Untracked and ignored files will not be affected.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Resetar fará com que você perca as alterações não confirmadas. Arquivos não rastreados e ignorados não serão afetados.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2271"/>
         <source>&lt;p&gt;Your branch appears to be up-to-date with its upstream branch. Resetting may cause your branch history to diverge from the remote branch history.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Seu branch parece estar atualizado com o branch upstream. Resetar pode fazer com que o histórico do seu branch divirja do histórico do branch remoto.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2218"/>
         <location filename="../src/ui/RepoView.cpp" line="2296"/>
         <source>amend</source>
-        <translation type="unfinished"></translation>
+        <translation>corrigir commit</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2296"/>
         <source>reset</source>
-        <translation type="unfinished"></translation>
+        <translation>resetar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2420"/>
         <location filename="../src/ui/RepoView.cpp" line="2484"/>
         <source>%1 of %2 submodules</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 de %2 submódulos</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2485"/>
         <location filename="../src/ui/RepoView.cpp" line="2509"/>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2361"/>
         <location filename="../src/ui/RepoView.cpp" line="2522"/>
         <source>update submodule</source>
-        <translation type="unfinished"></translation>
+        <translation>atualizar submódulo</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="192"/>
         <source>The indexer worker process crashed. If this problem persists please contact us at &lt;TODO: replace.support@gitahead.com&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>O processo do indexador parou de funcionar. Se o problema persistir, entre em contato conosco em &lt;TODO: replace.support@gitahead.com&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1474"/>
         <source>Please resolve conflicts before continue</source>
-        <translation type="unfinished"></translation>
+        <translation>Resolva os conflitos antes de continuar</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1475"/>
         <source>Conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>Conflito</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1505"/>
         <source>Rebase finished</source>
-        <translation type="unfinished"></translation>
+        <translation>Rebase concluído</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1638"/>
         <source>Force Push to %1?</source>
-        <translation type="unfinished"></translation>
+        <translation>Fazer push forçado para %1?</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1776"/>
         <source>You may want to integrate remote commits first by &lt;a href=&apos;action:pull&apos;&gt;pulling&lt;/a&gt;. Then &lt;a href=&apos;action:push?to=%1&apos;&gt;push&lt;/a&gt; again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Talvez você queira integrar os commits remotos primeiro fazendo &lt;a href=&apos;action:pull&apos;&gt;pull&lt;/a&gt;. Depois, faça &lt;a href=&apos;action:push?to=%1&apos;&gt;push&lt;/a&gt; novamente.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="1781"/>
         <source>If you really want the remote to lose commits, you may be able to &lt;a href=&apos;action:push?to=%1&amp;force=true&apos;&gt;force push&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se você realmente quer que o remoto perca commits, talvez seja possível &lt;a href=&apos;action:push?to=%1&amp;force=true&apos;&gt;fazer um push forçado&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2358"/>
         <source>Reset canceled.</source>
-        <translation type="unfinished"></translation>
+        <translation>Reset cancelado.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2424"/>
         <source>Untouched</source>
-        <translation type="unfinished"></translation>
+        <translation>Sem alterações</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2564"/>
         <source>Invalid Submodule Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Repositório de submódulo inválido</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2566"/>
         <source>The submodule &apos;%1&apos; doesn&apos;t have a valid repository. You may need to init and/or update the submodule to check out a repository.</source>
-        <translation type="unfinished"></translation>
+        <translation>O submódulo &apos;%1&apos; não tem um repositório válido. Talvez seja necessário inicializar e/ou atualizar o submódulo para fazer checkout de um repositório.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2695"/>
         <source>No terminal executable found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum executável de terminal encontrado</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2696"/>
         <source>No terminal executable was found. Please configure a terminal in the configuration.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum executável de terminal foi encontrado. Defina um terminal nas configurações.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2699"/>
         <source>Open Configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir configurações</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2948"/>
         <source>There was a merge conflict.</source>
-        <translation type="unfinished"></translation>
+        <translation>Houve um conflito de merge.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2951"/>
         <source>Resolve conflicts, then commit to conclude the %1. See &lt;a href=&apos;expand&apos;&gt;details&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Resolva os conflitos e depois faça commit para concluir o %1. Veja os &lt;a href=&apos;expand&apos;&gt;detalhes&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2953"/>
         <source>Resolve conflicts in each conflicted (!) file in one of the following ways:</source>
-        <translation type="unfinished"></translation>
+        <translation>Resolva os conflitos em cada arquivo em conflito (!) de uma das seguintes formas:</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2955"/>
         <source>1. Click the &apos;Ours&apos; or &apos;Theirs&apos; button to choose the correct change. Then click the &apos;Save&apos; button to apply.</source>
-        <translation type="unfinished"></translation>
+        <translation>1. Clique no botão &apos;Use o meu&apos; ou &apos;Use o outro&apos; para escolher a alteração correta. Depois, clique no botão &apos;Salvar&apos; para aplicá-la.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2957"/>
         <source>2. Edit the file in the editor to make a different change. Remember to remove conflict markers.</source>
-        <translation type="unfinished"></translation>
+        <translation>2. Edite o arquivo no editor para fazer uma alteração diferente. Lembre-se de remover os marcadores de conflito.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2959"/>
         <source>3. Use an external merge tool. Right-click on the files in the list and choose &apos;External Merge&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>3. Use uma ferramenta de merge externa. Clique com o botão direito nos arquivos da lista e escolha &apos;Mesclar externamente&apos;.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2961"/>
         <source>After all conflicts in the file are resolved, click the check box to mark it as resolved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Depois que todos os conflitos do arquivo forem resolvidos, clique na caixa de seleção para marcá-lo como resolvido.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2963"/>
         <source>After all conflicted files are staged, commit to conclude the %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Depois que todos os arquivos em conflito forem preparados, faça commit para concluir o %1.</translation>
     </message>
     <message>
         <location filename="../src/ui/RepoView.cpp" line="2975"/>
         <source>You can &lt;a href=&apos;action:abort&apos;&gt;abort&lt;/a&gt; the %1 to return the repository to its previous state.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você pode &lt;a href=&apos;action:abort&apos;&gt;abortar&lt;/a&gt; o %1 para que o repositório volte ao estado anterior.</translation>
     </message>
 </context>
 <context>
@@ -5218,12 +5228,12 @@ This reverts commit %2.</source>
     <message>
         <location filename="../src/git/Repository.cpp" line="1189"/>
         <source>Unknown error</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro desconhecido</translation>
     </message>
     <message>
         <location filename="../src/git/Repository.cpp" line="1260"/>
         <source>git-lfs not found</source>
-        <translation type="unfinished"></translation>
+        <translation>git-lfs não encontrado</translation>
     </message>
 </context>
 <context>
@@ -5231,7 +5241,7 @@ This reverts commit %2.</source>
     <message>
         <location filename="../src/ui/SearchField.cpp" line="92"/>
         <source>Search</source>
-        <translation type="unfinished">Procurar</translation>
+        <translation>Buscar</translation>
     </message>
 </context>
 <context>
@@ -5239,32 +5249,32 @@ This reverts commit %2.</source>
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="385"/>
         <source>Enable indexing</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativar indexação</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="400"/>
         <source>terms</source>
-        <translation type="unfinished"></translation>
+        <translation>termos</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="416"/>
         <source>lines</source>
-        <translation type="unfinished">linhas</translation>
+        <translation>linhas</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="430"/>
         <source>Limit commits to:</source>
-        <translation type="unfinished"></translation>
+        <translation>Limitar commits a:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="431"/>
         <source>Diff context:</source>
-        <translation type="unfinished"></translation>
+        <translation>Contexto do diff:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ConfigDialog.cpp" line="447"/>
         <source>Remove Index</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover índice</translation>
     </message>
 </context>
 <context>
@@ -5272,32 +5282,32 @@ This reverts commit %2.</source>
     <message>
         <location filename="../src/conf/Settings.cpp" line="172"/>
         <source>Prompt to edit stash message before stashing</source>
-        <translation type="unfinished"></translation>
+        <translation>Perguntar se deseja editar a mensagem antes de fazer stash</translation>
     </message>
     <message>
         <location filename="../src/conf/Settings.cpp" line="175"/>
         <source>Prompt to edit commit message before merging</source>
-        <translation type="unfinished"></translation>
+        <translation>Perguntar se deseja editar a mensagem de commit antes do merge</translation>
     </message>
     <message>
         <location filename="../src/conf/Settings.cpp" line="178"/>
         <source>Prompt to edit commit message before reverting</source>
-        <translation type="unfinished"></translation>
+        <translation>Perguntar se deseja editar a mensagem de commit antes de reverter</translation>
     </message>
     <message>
         <location filename="../src/conf/Settings.cpp" line="181"/>
         <source>Prompt to edit commit message before cherry-picking</source>
-        <translation type="unfinished"></translation>
+        <translation>Perguntar se deseja editar a mensagem de commit antes do cherry-pick</translation>
     </message>
     <message>
         <location filename="../src/conf/Settings.cpp" line="184"/>
         <source>Prompt to stage directories</source>
-        <translation type="unfinished"></translation>
+        <translation>Perguntar antes de preparar diretórios</translation>
     </message>
     <message>
         <location filename="../src/conf/Settings.cpp" line="187"/>
         <source>Prompt to stage large files</source>
-        <translation type="unfinished"></translation>
+        <translation>Perguntar antes de preparar arquivos grandes</translation>
     </message>
 </context>
 <context>
@@ -5305,67 +5315,67 @@ This reverts commit %2.</source>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="876"/>
         <source>Esc</source>
-        <translation type="unfinished">Esc</translation>
+        <translation>Esc</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="891"/>
         <source>Global git settings can be overridden for each repository in the corresponding repository configuration page.</source>
-        <translation type="unfinished"></translation>
+        <translation>As configurações globais do git podem ser substituídas em cada repositório na página de configuração do respectivo repositório.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="908"/>
         <source>Edit Config File...</source>
-        <translation type="unfinished">Editar arquivo de configuração...</translation>
+        <translation>Editar arquivo de configuração...</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="937"/>
         <source>General</source>
-        <translation type="unfinished">Geral</translation>
+        <translation>Geral</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="945"/>
         <source>Diff</source>
-        <translation type="unfinished">Diff</translation>
+        <translation>Diff</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="953"/>
         <source>Tools</source>
-        <translation type="unfinished">Ferramentas</translation>
+        <translation>Ferramentas</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="963"/>
         <source>Window</source>
-        <translation type="unfinished">Janela</translation>
+        <translation>Janela</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="971"/>
         <source>Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Editor</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="979"/>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualização</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="987"/>
         <source>Plugins</source>
-        <translation type="unfinished">Plugins</translation>
+        <translation>Plugins</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="995"/>
         <source>Misc</source>
-        <translation type="unfinished"></translation>
+        <translation>Diversos</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="1003"/>
         <source>Hotkeys</source>
-        <translation type="unfinished"></translation>
+        <translation>Teclas de atalho</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="1013"/>
         <source>Terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Terminal</translation>
     </message>
 </context>
 <context>
@@ -5373,22 +5383,22 @@ This reverts commit %2.</source>
     <message>
         <location filename="../src/tools/ShowTool.cpp" line="20"/>
         <source>Finder</source>
-        <translation type="unfinished"></translation>
+        <translation>Finder</translation>
     </message>
     <message>
         <location filename="../src/tools/ShowTool.cpp" line="22"/>
         <source>Explorer</source>
-        <translation type="unfinished"></translation>
+        <translation>Explorer</translation>
     </message>
     <message>
         <location filename="../src/tools/ShowTool.cpp" line="24"/>
         <source>Default File Browser</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerenciador de arquivos padrão</translation>
     </message>
     <message>
         <location filename="../src/tools/ShowTool.cpp" line="64"/>
         <source>Show in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar no %1</translation>
     </message>
 </context>
 <context>
@@ -5396,89 +5406,89 @@ This reverts commit %2.</source>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="705"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="708"/>
         <location filename="../src/ui/SideBar.cpp" line="811"/>
         <location filename="../src/ui/SideBar.cpp" line="897"/>
         <source>Remove</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="713"/>
         <source>Authorize</source>
-        <translation type="unfinished"></translation>
+        <translation>Autorizar</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="727"/>
         <source>Clone Repository</source>
-        <translation type="unfinished">Clonar repositório</translation>
+        <translation>Clonar repositório</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="738"/>
         <source>Open Existing Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir repositório existente</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="742"/>
         <source>Open Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir Repositório</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="751"/>
         <source>Initialize New Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Iniciar novo repositório</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="766"/>
         <source>Add %1 Account</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar conta %1</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="801"/>
         <source>&lt;p&gt;Are you sure you want to remove the remote repository association for %1?&lt;/p&gt;&lt;p&gt;The local clone itself will not be affected.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Tem certeza de que deseja remover a associação de repositório remoto de %1?&lt;/p&gt;&lt;p&gt;O clone local em si não será afetado.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="806"/>
         <source>Remove Repository Association?</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover associação de repositório?</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="830"/>
         <source>Clear All Recent</source>
-        <translation type="unfinished"></translation>
+        <translation>Limpar todos os recentes</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="834"/>
         <source>Show Full Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar caminho completo</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="844"/>
         <source>Filter Non-existent Paths</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrar caminhos inexistentes</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="852"/>
         <source>Refresh Remote Accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar contas remotas</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="859"/>
         <source>Show Full Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar nome completo</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="886"/>
         <source>&lt;p&gt;Are you sure you want to remove the %1 account for &apos;%2&apos;?&lt;/p&gt;&lt;p&gt;Only the account association will be removed. Remote configurations and local clones will not be affected.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Tem certeza de que deseja remover a conta %1 de &apos;%2&apos;?&lt;/p&gt;&lt;p&gt;Somente a associação da conta será removida. As configurações remotas e os clones locais não serão afetados.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/SideBar.cpp" line="891"/>
         <source>Remove Account?</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover conta?</translation>
     </message>
 </context>
 <context>
@@ -5486,108 +5496,108 @@ This reverts commit %2.</source>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="371"/>
         <source>Choose Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolher repositório</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="379"/>
         <source>Understand your history!</source>
-        <translation type="unfinished">Entenda sua história!</translation>
+        <translation>Entenda sua história!</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="434"/>
         <source>Clone Repository</source>
-        <translation type="unfinished">Clonar repositório</translation>
+        <translation>Clonar repositório</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="445"/>
         <source>Open Existing Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir repositório existente</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="449"/>
         <source>Open Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir Repositório</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="457"/>
         <source>Initialize New Repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Iniciar novo repositório</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="471"/>
         <source>Clear All</source>
-        <translation type="unfinished"></translation>
+        <translation>Limpar tudo</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="476"/>
         <source>Show Full Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar caminho completo</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="486"/>
         <source>Filter Non-existent Paths</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrar caminhos inexistentes</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="494"/>
         <source>Repositories:</source>
-        <translation type="unfinished"></translation>
+        <translation>Repositórios:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="542"/>
         <source>Refresh</source>
-        <translation type="unfinished">Atualizar</translation>
+        <translation>Atualizar</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="549"/>
         <source>Show Full Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar nome completo</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="577"/>
         <source>Remote:</source>
-        <translation type="unfinished"></translation>
+        <translation>Remoto:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="595"/>
         <source>View Getting Started Video</source>
-        <translation type="unfinished"></translation>
+        <translation>Assistir ao vídeo de introdução</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="710"/>
         <source>Clone</source>
-        <translation type="unfinished">Clonar</translation>
+        <translation>Clonar</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="710"/>
         <source>Open</source>
-        <translation type="unfinished">Abrir</translation>
+        <translation>Abrir</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="776"/>
         <source>&lt;p&gt;Are you sure you want to remove the %1 account for &apos;%2&apos;?&lt;/p&gt;&lt;p&gt;Only the account association will be removed. Remote configurations and local clones will not be affected.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Tem certeza de que deseja remover a conta %1 de &apos;%2&apos;?&lt;/p&gt;&lt;p&gt;Somente a associação da conta será removida. As configurações remotas e os clones locais não serão afetados.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="780"/>
         <source>Remove Account?</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover conta?</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="783"/>
         <location filename="../src/dialogs/StartDialog.cpp" line="803"/>
         <source>Remove</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="798"/>
         <source>&lt;p&gt;Are you sure you want to remove the remote repository association for %1?&lt;/p&gt;&lt;p&gt;The local clone itself will not be affected.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Tem certeza de que deseja remover a associação de repositório remoto de %1?&lt;/p&gt;&lt;p&gt;O clone local em si não será afetado.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/dialogs/StartDialog.cpp" line="801"/>
         <source>Remove Repository Association?</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover associação de repositório?</translation>
     </message>
 </context>
 <context>
@@ -5647,32 +5657,32 @@ This reverts commit %2.</source>
         <location filename="../src/dialogs/TagDialog.cpp" line="34"/>
         <location filename="../src/dialogs/TagDialog.cpp" line="71"/>
         <source>Create Tag</source>
-        <translation type="unfinished"></translation>
+        <translation>Criar tag</translation>
     </message>
     <message>
         <location filename="../src/dialogs/TagDialog.cpp" line="35"/>
         <source>Add a new tag at %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar uma nova tag em %1</translation>
     </message>
     <message>
         <location filename="../src/dialogs/TagDialog.cpp" line="39"/>
         <source>Force (replace existing tag)</source>
-        <translation type="unfinished"></translation>
+        <translation>Forçar (substituir a tag existente)</translation>
     </message>
     <message>
         <location filename="../src/dialogs/TagDialog.cpp" line="42"/>
         <source>Push to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Enviar para %1</translation>
     </message>
     <message>
         <location filename="../src/dialogs/TagDialog.cpp" line="46"/>
         <source>Annotated</source>
-        <translation type="unfinished"></translation>
+        <translation>Anotada</translation>
     </message>
     <message>
         <location filename="../src/dialogs/TagDialog.cpp" line="117"/>
         <source>Name</source>
-        <translation type="unfinished">Nome</translation>
+        <translation>Nome</translation>
     </message>
 </context>
 <context>
@@ -5680,80 +5690,81 @@ This reverts commit %2.</source>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="32"/>
         <source>Name</source>
-        <translation type="unfinished">Nome</translation>
+        <translation>Nome</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="38"/>
         <source>Content</source>
-        <translation type="unfinished"></translation>
+        <translation>Conteúdo</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="43"/>
         <location filename="../src/ui/TemplateDialog.cpp" line="317"/>
         <source>Add</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="52"/>
         <source>use %1 to declare the position of the cursor.</source>
-        <translation type="unfinished"></translation>
+        <translation>use %1 para indicar a posição do cursor.</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="56"/>
         <source>use ${files:x} to add all updated file names,
 x (number) determines the number of maximum files shown</source>
-        <translation type="unfinished"></translation>
+        <translation>use ${files:x} para adicionar os nomes de todos os arquivos atualizados,
+x (número) determina o número máximo de arquivos exibidos</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="66"/>
         <source>Remove</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="72"/>
         <source>First template will be applied automatically</source>
-        <translation type="unfinished"></translation>
+        <translation>O primeiro modelo será aplicado automaticamente</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="79"/>
         <source>Up</source>
-        <translation type="unfinished"></translation>
+        <translation>Para cima</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="80"/>
         <source>Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Para baixo</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="95"/>
         <source>Import</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="96"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>Exportar</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="243"/>
         <source>Open File</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir arquivo</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="244"/>
         <location filename="../src/ui/TemplateDialog.cpp" line="287"/>
         <source>Gittyup Templates (*%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Modelos do Gittyup (*%1)</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="284"/>
         <source>Save Templates</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar modelos</translation>
     </message>
     <message>
         <location filename="../src/ui/TemplateDialog.cpp" line="313"/>
         <source>Replace</source>
-        <translation type="unfinished">Substituir</translation>
+        <translation>Substituir</translation>
     </message>
 </context>
 <context>
@@ -5762,22 +5773,22 @@ x (number) determines the number of maximum files shown</source>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="833"/>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="857"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalar</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="846"/>
         <source>Name:</source>
-        <translation type="unfinished">Nome:</translation>
+        <translation>Nome:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="847"/>
         <source>Location:</source>
-        <translation type="unfinished"></translation>
+        <translation>Local:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="857"/>
         <source>Uninstall</source>
-        <translation type="unfinished"></translation>
+        <translation>Desinstalar</translation>
     </message>
 </context>
 <context>
@@ -5785,32 +5796,32 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="87"/>
         <source>Replace...</source>
-        <translation type="unfinished"></translation>
+        <translation>Substituir...</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="88"/>
         <source>Replace All...</source>
-        <translation type="unfinished"></translation>
+        <translation>Substituir tudo...</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="117"/>
         <source>Ignore</source>
-        <translation type="unfinished">Ignorar</translation>
+        <translation>Ignorar</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="136"/>
         <source>Ignore All</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorar tudo</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="142"/>
         <source>Add to User Dictionary</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar ao dicionário do usuário</translation>
     </message>
     <message>
         <location filename="../src/ui/CommitEditor.cpp" line="156"/>
         <source>Do not Ignore</source>
-        <translation type="unfinished"></translation>
+        <translation>Não ignorar</translation>
     </message>
 </context>
 <context>
@@ -5818,37 +5829,37 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/dialogs/ThemeDialog.cpp" line="102"/>
         <source>A flexible look matching system colors</source>
-        <translation type="unfinished"></translation>
+        <translation>Uma aparência flexível que combina com as cores do sistema</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ThemeDialog.cpp" line="96"/>
         <source>Dark Theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Tema escuro</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ThemeDialog.cpp" line="89"/>
         <source>Pick a theme for Gittyup</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolha um tema para o Gittyup</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ThemeDialog.cpp" line="92"/>
         <source>Default Theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Tema padrão</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ThemeDialog.cpp" line="93"/>
         <source>A consistent bright theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Um tema claro e consistente</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ThemeDialog.cpp" line="97"/>
         <source>A consistent look optimal for reducing eye strain</source>
-        <translation type="unfinished"></translation>
+        <translation>Uma aparência consistente, ideal para reduzir o cansaço visual</translation>
     </message>
     <message>
         <location filename="../src/dialogs/ThemeDialog.cpp" line="101"/>
         <source>System Theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Tema do sistema</translation>
     </message>
 </context>
 <context>
@@ -5856,108 +5867,108 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="737"/>
         <source>Show repository sidebar</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar barra lateral do repositório</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="751"/>
         <source>Previous</source>
-        <translation type="unfinished"></translation>
+        <translation>Anterior</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="763"/>
         <source>Next</source>
-        <translation type="unfinished"></translation>
+        <translation>Próximo</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="779"/>
         <source>Fetch</source>
-        <translation type="unfinished">Fetch</translation>
+        <translation>Fetch</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="784"/>
         <source>Pull</source>
-        <translation type="unfinished">Pull</translation>
+        <translation>Pull</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="790"/>
         <source>Merge</source>
-        <translation type="unfinished"></translation>
+        <translation>Merge</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="794"/>
         <source>Rebase</source>
-        <translation type="unfinished">Rebase</translation>
+        <translation>Rebase</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="801"/>
         <source>Push</source>
-        <translation type="unfinished">Push</translation>
+        <translation>Push</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="807"/>
         <source>Checkout</source>
-        <translation type="unfinished">Checkout</translation>
+        <translation>Checkout</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="819"/>
         <source>Stash</source>
-        <translation type="unfinished"></translation>
+        <translation>Stash</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="824"/>
         <source>Pop Stash</source>
-        <translation>Descartar Stash</translation>
+        <translation>Aplicar e remover stash</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="849"/>
         <source>Open Terminal</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir terminal</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="861"/>
         <source>Open file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir gerenciador de arquivos</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="873"/>
         <source>Configure Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurações</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="881"/>
         <source>Repository settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurações do repositório</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="885"/>
         <source>Application settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurações do aplicativo</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="892"/>
         <location filename="../src/ui/ToolBar.cpp" line="1021"/>
         <source>Show Log</source>
-        <translation type="unfinished">Mostrar log</translation>
+        <translation>Mostrar log</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="910"/>
         <source>Double Tree View</source>
-        <translation type="unfinished"></translation>
+        <translation>Visualização em duas árvores</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="915"/>
         <source>Tree View</source>
-        <translation type="unfinished"></translation>
+        <translation>Visualização em árvore</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="928"/>
         <source>Show Starred Commits</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar commits marcados com estrela</translation>
     </message>
     <message>
         <location filename="../src/ui/ToolBar.cpp" line="1021"/>
         <source>Hide Log</source>
-        <translation type="unfinished">Ocultar Log</translation>
+        <translation>Ocultar Log</translation>
     </message>
 </context>
 <context>
@@ -5965,42 +5976,42 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="335"/>
         <source>Keep backup of merge files (.orig)</source>
-        <translation type="unfinished"></translation>
+        <translation>Manter backup dos arquivos de merge (.orig)</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="342"/>
         <source>External editor:</source>
-        <translation type="unfinished"></translation>
+        <translation>Editor externo:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="343"/>
         <source>External diff:</source>
-        <translation type="unfinished"></translation>
+        <translation>Diff externo:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="344"/>
         <source>External merge:</source>
-        <translation type="unfinished"></translation>
+        <translation>Merge externo:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="345"/>
         <source>Backup files:</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos de backup:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="348"/>
         <source>Terminal emulator command:</source>
-        <translation type="unfinished"></translation>
+        <translation>Comando do emulador de terminal:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="360"/>
         <source>File manager command:</source>
-        <translation type="unfinished"></translation>
+        <translation>Comando do gerenciador de arquivos:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="388"/>
         <source>Configure</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurar</translation>
     </message>
 </context>
 <context>
@@ -6008,7 +6019,7 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/ui/TreeModel.cpp" line="143"/>
         <source>Submodule</source>
-        <translation type="unfinished">Submódulo</translation>
+        <translation>Submódulo</translation>
     </message>
 </context>
 <context>
@@ -6016,38 +6027,38 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/ui/TreeView.cpp" line="136"/>
         <source>Directory</source>
-        <translation type="unfinished">Diretório</translation>
+        <translation>Diretório</translation>
     </message>
     <message>
         <location filename="../src/ui/TreeView.cpp" line="136"/>
         <source>File</source>
-        <translation type="unfinished">Arquivo</translation>
+        <translation>Arquivo</translation>
     </message>
     <message>
         <location filename="../src/ui/TreeView.cpp" line="137"/>
         <source>Remove or discard %1?</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover ou descartar %1?</translation>
     </message>
     <message>
         <location filename="../src/ui/TreeView.cpp" line="139"/>
         <source>Are you sure you want to remove or discard all changes in &apos;%1&apos;?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tem certeza de que deseja remover ou descartar todas as alterações em &apos;%1&apos;?</translation>
     </message>
     <message>
         <location filename="../src/ui/TreeView.cpp" line="144"/>
         <source>This action cannot be undone.</source>
-        <translation type="unfinished">Essa ação não pode ser desfeita.</translation>
+        <translation>Essa ação não pode ser desfeita.</translation>
     </message>
     <message>
         <location filename="../src/ui/TreeView.cpp" line="147"/>
         <location filename="../src/ui/TreeView.cpp" line="159"/>
         <source>Discard</source>
-        <translation type="unfinished">Descartar</translation>
+        <translation>Descartar</translation>
     </message>
     <message>
         <location filename="../src/ui/TreeView.cpp" line="160"/>
         <source>discard</source>
-        <translation type="unfinished">descartar</translation>
+        <translation>descartar</translation>
     </message>
 </context>
 <context>
@@ -6055,17 +6066,17 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/ui/TreeWidget.cpp" line="54"/>
         <source>Search:</source>
-        <translation type="unfinished"></translation>
+        <translation>Buscar:</translation>
     </message>
     <message>
         <location filename="../src/ui/TreeWidget.cpp" line="57"/>
         <source>Regex</source>
-        <translation type="unfinished"></translation>
+        <translation>Regex</translation>
     </message>
     <message>
         <location filename="../src/ui/TreeWidget.cpp" line="59"/>
         <source>Case Sensitive</source>
-        <translation type="unfinished"></translation>
+        <translation>Diferenciar maiúsculas de minúsculas</translation>
     </message>
 </context>
 <context>
@@ -6073,12 +6084,12 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/update/UpToDateDialog.cpp" line="19"/>
         <source>Already Up-to-date</source>
-        <translation type="unfinished"></translation>
+        <translation>Já atualizado</translation>
     </message>
     <message>
         <location filename="../src/update/UpToDateDialog.cpp" line="30"/>
         <source>%1 is already up-to-date. You have version %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>O %1 já está atualizado. Você tem a versão %2.</translation>
     </message>
 </context>
 <context>
@@ -6086,53 +6097,53 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="51"/>
         <source>Update %1</source>
-        <translation type="unfinished">Atualizar %1</translation>
+        <translation>Atualizar %1</translation>
     </message>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="61"/>
         <location filename="../src/update/UpdateDialog.cpp" line="85"/>
         <source>&lt;h3&gt;A new version of %1 is available!&lt;/h3&gt;&lt;p&gt;%1 %2 is now available - you have %3. The new version will be soon available in your package manager. Just update your system.&lt;/p&gt;&lt;b&gt;Release Notes:&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h3&gt;Há uma nova versão do %1 disponível!&lt;/h3&gt;&lt;p&gt;O %1 %2 já está disponível. Você tem o %3. A nova versão estará disponível em breve no seu gerenciador de pacotes. Basta atualizar seu sistema.&lt;/p&gt;&lt;b&gt;Notas da versão:&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="68"/>
         <source>&lt;h3&gt;A new version of %1 is available!&lt;/h3&gt;&lt;p&gt;%1 %2 is now available - you have %3. Would you like to download it now?&lt;/p&gt;&lt;b&gt;Release Notes:&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h3&gt;Há uma nova versão do %1 disponível!&lt;/h3&gt;&lt;p&gt;O %1 %2 já está disponível. Você tem o %3. Deseja baixá-lo agora?&lt;/p&gt;&lt;b&gt;Notas da versão:&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="75"/>
         <source>&lt;h3&gt;A new version of %1 is available!&lt;/h3&gt;&lt;p&gt;%1 %2 is now available - you have %3.&lt;/p&gt;&lt;p&gt;If you downloaded the flatpak package over a package manager or from flathub.org &lt;br/&gt;you don&apos;t have to install manually a new version. It will be available within the next &lt;br/&gt;days during your system update: &lt;code&gt;flatpak update&lt;/code&gt;&lt;/p&gt;&lt;b&gt;Release Notes:&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h3&gt;Há uma nova versão do %1 disponível!&lt;/h3&gt;&lt;p&gt;O %1 %2 já está disponível. Você tem o %3.&lt;/p&gt;&lt;p&gt;Se você baixou o pacote flatpak por um gerenciador de pacotes ou do flathub.org, &lt;br/&gt;não precisa instalar a nova versão manualmente. Ela estará disponível nos próximos &lt;br/&gt;dias durante a atualização do seu sistema: &lt;code&gt;flatpak update&lt;/code&gt;&lt;/p&gt;&lt;b&gt;Notas da versão:&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="100"/>
         <source>Automatically download and install updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixar e instalar atualizações automaticamente</translation>
     </message>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="112"/>
         <source>Install Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalar atualização</translation>
     </message>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="114"/>
         <source>Remind Me Later</source>
-        <translation type="unfinished"></translation>
+        <translation>Lembrar mais tarde</translation>
     </message>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="118"/>
         <source>Skip This Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Pular esta versão</translation>
     </message>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="138"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../src/update/UpdateDialog.cpp" line="150"/>
         <source>Donate</source>
-        <translation type="unfinished"></translation>
+        <translation>Doar</translation>
     </message>
 </context>
 <context>
@@ -6140,22 +6151,22 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="750"/>
         <source>Check for updates automatically</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificar atualizações automaticamente</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="762"/>
         <source>Automatically download and install updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixar e instalar atualizações automaticamente</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="772"/>
         <source>Check Now</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificar agora</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="777"/>
         <source>Software Update:</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualização de software:</translation>
     </message>
 </context>
 <context>
@@ -6163,17 +6174,17 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/dialogs/UpdateSubmodulesDialog.cpp" line="110"/>
         <source>Recursive</source>
-        <translation type="unfinished"></translation>
+        <translation>Recursivo</translation>
     </message>
     <message>
         <location filename="../src/dialogs/UpdateSubmodulesDialog.cpp" line="113"/>
         <source>Init</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicializar</translation>
     </message>
     <message>
         <location filename="../src/dialogs/UpdateSubmodulesDialog.cpp" line="118"/>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar</translation>
     </message>
 </context>
 <context>
@@ -6181,54 +6192,54 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/update/Updater_win.cpp" line="23"/>
         <source>Installer failed to start</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao iniciar o instalador</translation>
     </message>
     <message>
         <location filename="../src/update/Updater.cpp" line="348"/>
         <location filename="../src/update/Updater.cpp" line="370"/>
         <source>Helper application failed to start</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao iniciar o aplicativo auxiliar</translation>
     </message>
     <message>
         <location filename="../src/update/Updater.cpp" line="100"/>
         <source>Update Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha na atualização</translation>
     </message>
     <message>
         <location filename="../src/update/Updater.cpp" line="115"/>
         <source>Unable to check for updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível verificar se há atualizações</translation>
     </message>
     <message>
         <location filename="../src/update/Updater.cpp" line="199"/>
         <source>Unable to download update</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível baixar a atualização</translation>
     </message>
     <message>
         <location filename="../src/update/Updater.cpp" line="202"/>
         <source>Unable to open temporary file</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível abrir o arquivo temporário</translation>
     </message>
     <message>
         <location filename="../src/update/Updater.cpp" line="259"/>
         <source>Unable to install update</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível instalar a atualização</translation>
     </message>
     <message>
         <location filename="../src/update/Updater.cpp" line="262"/>
         <source>Some windows failed to close. You can download the binary manually from %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível fechar algumas janelas. Você pode baixar o binário manualmente em %1</translation>
     </message>
     <message>
         <location filename="../src/update/Updater.cpp" line="270"/>
         <source>Unknown install error</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro de instalação desconhecido</translation>
     </message>
     <message>
         <location filename="../src/update/Updater.cpp" line="333"/>
         <location filename="../src/update/Updater.cpp" line="361"/>
         <source>Installer script failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha no script do instalador: %1</translation>
     </message>
 </context>
 <context>
@@ -6236,117 +6247,117 @@ x (number) determines the number of maximum files shown</source>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="457"/>
         <source>Add New Theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar novo tema</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="458"/>
         <source>Edit Current Theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Editar tema atual</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="482"/>
         <source>Create Theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Criar tema</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="492"/>
         <source>Theme Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome do tema</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="524"/>
         <source>Restart?</source>
-        <translation type="unfinished"></translation>
+        <translation>Reiniciar?</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="525"/>
         <source>The application must be restarted for the theme change to take effect.</source>
-        <translation type="unfinished"></translation>
+        <translation>O aplicativo precisa ser reiniciado para que a alteração do tema tenha efeito.</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="527"/>
         <source>Do you want to restart now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Deseja reiniciar agora?</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="529"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Reiniciar</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="530"/>
         <source>Later</source>
-        <translation type="unfinished"></translation>
+        <translation>Mais tarde</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="548"/>
         <source>Show full repository path</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar caminho completo do repositório</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="555"/>
         <source>Hide automatically</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocultar automaticamente</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="563"/>
         <source>Open submodules in tabs</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir submódulos em abas</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="571"/>
         <source>Open all repositories in tabs</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir todos os repositórios em abas</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="578"/>
         <source>Hide Menubar</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocultar barra de menus</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="584"/>
         <source>Hide Repository Sidebar after opening a repository</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocultar a barra lateral do repositório após abrir um repositório</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="591"/>
         <source>Show Avatars</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar avatares</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="597"/>
         <source>Show Window Maximized when opened</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar janela maximizada ao abrir</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="650"/>
         <source>Theme:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tema:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="651"/>
         <source>Title:</source>
-        <translation type="unfinished"></translation>
+        <translation>Título:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="652"/>
         <source>Log:</source>
-        <translation type="unfinished"></translation>
+        <translation>Log:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="653"/>
         <source>Tabs:</source>
-        <translation type="unfinished"></translation>
+        <translation>Abas:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="655"/>
         <source>View:</source>
-        <translation type="unfinished"></translation>
+        <translation>Visualização:</translation>
     </message>
     <message>
         <location filename="../src/dialogs/SettingsDialog.cpp" line="659"/>
         <source>Prompt:</source>
-        <translation type="unfinished"></translation>
+        <translation>Avisos:</translation>
     </message>
 </context>
 <context>
@@ -6355,28 +6366,28 @@ x (number) determines the number of maximum files shown</source>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="220"/>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="246"/>
         <source>Use Theirs: Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Use o outro: Deletar</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="228"/>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="239"/>
         <source>Use Ours: Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Use o meu: Deletar</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="254"/>
         <source>both: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ambos: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="258"/>
         <source>ours: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>meu: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/DiffView/FileWidget.cpp" line="262"/>
         <source>theirs: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>outro: %1</translation>
     </message>
 </context>
 </TS>
