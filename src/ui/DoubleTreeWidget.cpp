@@ -129,6 +129,7 @@ DoubleTreeWidget::DoubleTreeWidget(const git::Repository &repo, QWidget *parent)
   fileViewLayout->addLayout(buttonLayout);
   fileViewLayout->addWidget(mFileView);
   mFileView->setCurrentIndex(DoubleTreeWidget::Diff);
+  diffView->setChecked(true);
   mFileView->show();
   QWidget *fileView = new QWidget(this);
   fileView->setLayout(fileViewLayout);

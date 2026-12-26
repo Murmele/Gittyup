@@ -7,7 +7,9 @@
 #include "ui/DiffView/DiffView.h"
 #include "ui/DiffView/HunkWidget.h"
 
+#include <QPushButton>
 #include <QScrollBar>
+#include <QStackedWidget>
 
 using namespace Test;
 using namespace QTest;
@@ -54,9 +56,67 @@ class TestDiffView : public QObject {
   Q_OBJECT
 
 private slots:
+  void viewButtonsTrackDisplayedView();
   void loadsUntilScrollbarVisible_data();
   void loadsUntilScrollbarVisible();
 };
+
+void TestDiffView::viewButtonsTrackDisplayedView() {
+  ScratchRepository repo;
+  QDir workdir = repo->workdir();
+  QVERIFY(writeFiles(workdir, {{"file.txt", "before\n"}}));
+  repo->index().setStaged({"file.txt"}, true);
+  QVERIFY(repo->commit("initial"));
+  QVERIFY(writeFiles(workdir, {{"file.txt", "after\n"}}));
+  repo->index().setStaged({"file.txt"}, true);
+  QVERIFY(repo->commit("change"));
+
+  MainWindow window(repo);
+  window.show();
+  QVERIFY(qWaitForWindowExposed(&window));
+  RepoView *repoView = window.currentView();
+  repoView->selectFirstCommit();
+
+  auto doubleTree = repoView->findChild<DoubleTreeWidget *>();
+  QVERIFY(doubleTree);
+  auto tree = doubleTree->findChild<TreeView *>("Unstaged");
+  QVERIFY(tree);
+  QTRY_VERIFY_WITH_TIMEOUT(tree->model()->rowCount() > 0, 10000);
+  QModelIndex file = tree->model()->index(0, 0);
+  QVERIFY(file.isValid());
+  tree->selectionModel()->select(file, QItemSelectionModel::ClearAndSelect);
+
+  auto diffView = doubleTree->findChild<DiffView *>();
+  QVERIFY(diffView);
+  auto stack = qobject_cast<QStackedWidget *>(diffView->parentWidget());
+  QVERIFY(stack);
+  QPushButton *diffButton = nullptr;
+  QPushButton *blameButton = nullptr;
+  for (auto button : doubleTree->findChildren<QPushButton *>()) {
+    if (button->text() == DoubleTreeWidget::tr("Diff"))
+      diffButton = button;
+    else if (button->text() == DoubleTreeWidget::tr("Blame"))
+      blameButton = button;
+  }
+  QVERIFY(diffButton);
+  QVERIFY(blameButton);
+  QVERIFY(diffButton->isChecked());
+  QVERIFY(!blameButton->isChecked());
+  QCOMPARE(stack->currentWidget(), diffView);
+  QCOMPARE(tree->selectionMode(), QAbstractItemView::ExtendedSelection);
+
+  blameButton->click();
+  QVERIFY(blameButton->isChecked());
+  QVERIFY(!diffButton->isChecked());
+  QVERIFY(stack->currentWidget() != diffView);
+  QCOMPARE(tree->selectionMode(), QAbstractItemView::SingleSelection);
+
+  diffButton->click();
+  QVERIFY(diffButton->isChecked());
+  QVERIFY(!blameButton->isChecked());
+  QCOMPARE(stack->currentWidget(), diffView);
+  QCOMPARE(tree->selectionMode(), QAbstractItemView::ExtendedSelection);
+}
 
 void TestDiffView::loadsUntilScrollbarVisible_data() {
   QTest::addColumn<bool>("manyFiles");
