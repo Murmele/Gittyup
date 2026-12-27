@@ -11,7 +11,8 @@ set(LANGUAGES
     pt
     pt_BR
     sv
-    zh_CN)
+    zh_CN
+    hu)
 
 set(SRC_DIR ${CMAKE_SOURCE_DIR}/src)
 file(GLOB_RECURSE SOURCE_FILES ${SRC_DIR}/*.h ${SRC_DIR}/*.cpp ${SRC_DIR}/*.mm)
