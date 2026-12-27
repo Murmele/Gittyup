@@ -142,7 +142,7 @@ public:
 
   // log window
   bool isLogVisible() const;
-  void setLogVisible(bool visible);
+  void setLogVisible(bool visible, bool userInitiated = false);
 
   /*!
    * \brief addLogEntry
@@ -382,7 +382,7 @@ private:
 
   void notifyReferenceUpdated(const QString &name);
 
-  void startLogTimer();
+  void startLogTimer(bool newOperation = false);
   bool suspendLogTimer();
   void resumeLogTimer(bool suspended = true);
 
@@ -428,6 +428,8 @@ private:
   LogView *mLogView;
   QTimer mLogTimer;
   bool mIsLogVisible = false;
+  bool mLogErrorInserted = false;
+  bool mLogHiddenByUser = false;
 
   QTimer mFetchTimer;
   RemoteCallbacks *mCallbacks = nullptr;

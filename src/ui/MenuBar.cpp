@@ -496,7 +496,7 @@ MenuBar::MenuBar(QWidget *parent) : QMenuBar(parent) {
   toggleLogHotkey.use(mToggleLog);
   connect(mToggleLog, &QAction::triggered, [this] {
     RepoView *view = this->view();
-    view->setLogVisible(!view->isLogVisible());
+    view->setLogVisible(!view->isLogVisible(), true);
   });
 
   mToggleMaximize = new StateAction(tr("Normal"), tr("Maximize"), viewMenu);

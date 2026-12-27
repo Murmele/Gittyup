@@ -893,7 +893,7 @@ ToolBar::ToolBar(MainWindow *parent) : QToolBar(parent) {
   addWidget(mLogButton);
   connect(mLogButton, &Button::clicked, [this] {
     RepoView *view = this->currentView();
-    view->setLogVisible(!view->isLogVisible());
+    view->setLogVisible(!view->isLogVisible(), true);
   });
 
   SegmentedButton *mode = new SegmentedButton(this);
