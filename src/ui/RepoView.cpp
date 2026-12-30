@@ -228,12 +228,6 @@ RepoView::RepoView(const git::Repository &repo, MainWindow *parent)
   headerLayout->setSpacing(4);
   sidebarLayout->addWidget(header);
 
-  // Hide references when commit list is filtered.
-  connect(searchField, &QLineEdit::textChanged, header,
-          [header](const QString &text) {
-            header->setVisible(text.simplified().isEmpty());
-          });
-
   // Create header tool bar.
   CommitToolBar *commitToolBar = new CommitToolBar(header);
   headerLayout->addWidget(commitToolBar);
@@ -282,12 +276,6 @@ RepoView::RepoView(const git::Repository &repo, MainWindow *parent)
             mCommits->setPathspec(pathspec,
                                   config.value<bool>("index.enable", true));
           });
-
-  // Respond to search query change.
-  connect(searchField, &SearchField::textChanged, mCommits,
-          &CommitList::setFilter);
-  connect(mIndex, &Index::indexReset, this,
-          [this, searchField] { mCommits->setFilter(searchField->text()); });
 
   mDetails = new DetailView(repo, this);
 
@@ -444,6 +432,17 @@ RepoView::RepoView(const git::Repository &repo, MainWindow *parent)
   // Connect automatic fetch timer.
   connect(&mFetchTimer, &QTimer::timeout, this,
           [this] { fetch(git::Remote(), false, false); });
+
+  // The shared search field may already contain a query when this tab
+  // opens, and an up-to-date index may never emit another reset.
+  auto applySearch = [this, header, searchField] {
+    const QString text = searchField->text();
+    header->setVisible(text.simplified().isEmpty());
+    mCommits->setFilter(text);
+  };
+  connect(searchField, &SearchField::textChanged, this, applySearch);
+  connect(mIndex, &Index::indexReset, this, applySearch);
+  applySearch();
 }
 
 void RepoView::diffSelected(const git::Diff diff, const QString &file,
