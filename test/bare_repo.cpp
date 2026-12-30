@@ -58,6 +58,8 @@ void TestBareRepo::initTestCase() {
     mouseClick(plus, Qt::LeftButton);
   }
 
+  // The click can return while the menu is still open.
+  QTRY_VERIFY(QApplication::activeModalWidget());
   CloneDialog *cloneDialog =
       qobject_cast<CloneDialog *>(QApplication::activeModalWidget());
   QVERIFY(cloneDialog);

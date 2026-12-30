@@ -24,6 +24,7 @@
 #include <QLineEdit>
 #include <QMenu>
 #include <QPushButton>
+#include <QSignalSpy>
 #include <QTextEdit>
 #include <QTextStream>
 #include <QToolButton>
@@ -77,6 +78,8 @@ void TestInitRepo::initTestCase() {
     mouseClick(plus, Qt::LeftButton);
   }
 
+  // The click can return while the menu is still open.
+  QTRY_VERIFY(QApplication::activeModalWidget());
   CloneDialog *cloneDialog =
       qobject_cast<CloneDialog *>(QApplication::activeModalWidget());
   QVERIFY(cloneDialog);
@@ -211,11 +214,13 @@ void TestInitRepo::editFile() {
     keyClick(menu, Qt::Key_Return);
   });
 
+  QSignalSpy dismissed(edit->menu(), &QMenu::aboutToHide);
   {
     auto timeout = Timeout(1000, "Popup didn't close in time");
     // mouseClick(edit, Qt::LeftButton);
     edit->click();
   }
+  QTRY_COMPARE(dismissed.count(), 1);
 }
 
 void TestInitRepo::cleanupTestCase() {
